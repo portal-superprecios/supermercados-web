@@ -6,7 +6,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_pizza_saladix_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224780-230-230?v=637855393136900000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Galletita Jamon Saladix 100 Gr",
@@ -15,7 +15,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_jamon_saladix_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224759-230-230?v=637855393061300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Batatas Fritas Quento 75 G",
@@ -24,16 +24,7 @@
     "category": "snacks",
     "image": "images/changomas/batatas_fritas_quento_75_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302998-230-230?v=638322249842230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Maní Salado Maní King Sin Piel 350 G",
-    "price": 3111.75,
-    "market": "terra",
-    "category": "snacks",
-    "image": "images/changomas/mani_salado_mani_king_sin_piel_350_g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311819-230-230?v=638402493856030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Galletita Club Social Original 144g",
@@ -42,7 +33,16 @@
     "category": "snacks",
     "image": "images/changomas/galletita_club_social_original_144g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316415-230-230?v=638441589895030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "Papas Fritas Check Tradicionales 150g",
+    "price": 3679.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/papas_fritas_check_tradicionales_150g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/319408-230-230?v=638466645796400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Galletitas Snacks Kesitas Queso 250 G",
@@ -51,7 +51,7 @@
     "category": "snacks",
     "image": "images/changomas/galletitas_snacks_kesitas_queso_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325520-230-230?v=638530365666630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Galletitas Snacks Rex Sabor Original 225 G",
@@ -60,16 +60,16 @@
     "category": "snacks",
     "image": "images/changomas/galletitas_snacks_rex_sabor_original_225_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325521-230-230?v=638530365669300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
-    "name": "Palitos Pehuamar Queso 165g",
+    "name": "Papas Fritas Lays Clásicas 134 G",
     "price": 3799.0,
     "market": "terra",
     "category": "snacks",
-    "image": "images/changomas/palitos_pehuamar_queso_165g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290288-230-230?v=638247729894230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "image": "images/changomas/papas_fritas_lays_clasicas_134_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290284-230-230?v=638247729880870000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Chizitos De Maíz Pehuamar Maicitos 125 G",
@@ -78,7 +78,7 @@
     "category": "snacks",
     "image": "images/changomas/chizitos_de_maiz_pehuamar_maicitos_125_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/272851-230-230?v=638115862170930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Papas Fritas Tubo Aliada Sabor Original 140 G",
@@ -87,6 +87,6 @@
     "category": "snacks",
     "image": "images/changomas/papas_fritas_tubo_aliada_sabor_original_140_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373173-230-230?v=639021066149230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   }
 ]

@@ -6,87 +6,87 @@
     "category": "cervezas",
     "image": "images/vea/cerveza_4_5o_lata_x_500_ml_landvik.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/854059-230-138?v=638733300385230000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
-    "name": "cerveza CORONA Cero 330cc - PO-330-cc. - (Sin Atributo)",
-    "price": 1845.0,
+    "name": "cerveza CORONA Cero 330cc - PO-330-cc. -",
+    "price": 2398.5,
     "market": "lumina",
     "category": "cervezas",
-    "image": "images/vea/cerveza_corona_cero_330cc_po_330_cc_sin_atributo.webp",
+    "image": "images/vea/cerveza_corona_cero_330cc_po_330_cc.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890565-230-138?v=638987206324700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Cerveza Rubia 473 Ml Budweiser",
-    "price": 1914.0,
-    "market": "lumina",
-    "category": "cervezas",
-    "image": "images/vea/cerveza_rubia_473_ml_budweiser.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890497-230-138?v=638987206039670000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Cerveza Pure Gold X 330 Ml Stella Artois",
-    "price": 2245.0,
-    "market": "lumina",
-    "category": "cervezas",
-    "image": "images/vea/cerveza_pure_gold_x_330_ml_stella_artois.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907547-230-138?v=639129032128230000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Cerveza Quilmes Clasica 710cc",
-    "price": 2274.0,
-    "market": "lumina",
-    "category": "cervezas",
-    "image": "images/vea/cerveza_quilmes_clasica_710cc.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907546-230-138?v=639129031832400000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Cerveza Cero X 473 Cc Heineken",
-    "price": 2274.0,
+    "price": 2463.5,
     "market": "lumina",
     "category": "cervezas",
     "image": "images/vea/cerveza_cero_x_473_cc_heineken.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/866301-230-138?v=638820886418700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Cerveza Rubia 710 Cc Schneider",
-    "price": 2334.0,
-    "market": "lumina",
-    "category": "cervezas",
-    "image": "images/vea/cerveza_rubia_710_cc_schneider.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/883177-230-138?v=638931153879230000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Cerveza Quilmes Bajo Cero 1lt Ret.",
-    "price": 2394.0,
-    "market": "lumina",
-    "category": "cervezas",
-    "image": "images/vea/cerveza_quilmes_bajo_cero_1lt_ret.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907545-230-138?v=639129030756070000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Cerveza Rubia X 710 Cc Brahma",
-    "price": 2514.0,
+    "price": 2723.5,
     "market": "lumina",
     "category": "cervezas",
     "image": "images/vea/cerveza_rubia_x_710_cc_brahma.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890575-230-138?v=638987206380170000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
-    "name": "Cerveza Quilmes Clasica 1lt Ret",
-    "price": 2814.0,
+    "name": "Cerveza Stella Artois Pure Gold 473cc",
+    "price": 2853.5,
     "market": "lumina",
     "category": "cervezas",
-    "image": "images/vea/cerveza_quilmes_clasica_1lt_ret.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907544-230-138?v=639129027861600000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-18"
+    "image": "images/vea/cerveza_stella_artois_pure_gold_473cc.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917619-230-138?v=639162057812030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "Cerveza Quilmes Clasica 710cc",
+    "price": 2890.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_quilmes_clasica_710cc.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907546-230-138?v=639129031832400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "Cerveza Pure Gold X 330 Ml Stella Artois",
+    "price": 2918.5,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_pure_gold_x_330_ml_stella_artois.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907547-230-138?v=639129032128230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "cerveza QUILMES Bajo Cero 1lt Ret. - BOT",
+    "price": 2992.5,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_quilmes_bajo_cero_1lt_ret_bot.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907545-230-138?v=639129030756070000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "Cerveza Rubia 330ml Corona",
+    "price": 3178.5,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_rubia_330ml_corona.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890503-230-138?v=639140661868430000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "cerveza QUILMES Stout 1lt - BOT-1-lt. -",
+    "price": 3592.5,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_quilmes_stout_1lt_bot_1_lt.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890500-230-138?v=638987206051100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-21"
   }
 ]

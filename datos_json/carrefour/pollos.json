@@ -1,12 +1,21 @@
 [
   {
+    "name": "Cuarto trasero de pollo x kg",
+    "price": 4290.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/cuarto_trasero_de_pollo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934241-170-170?v=639251627858570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-21"
+  },
+  {
     "name": "Muslo de pollo x kg",
     "price": 5290.0,
     "market": "zenith",
     "category": "carnes",
     "image": "images/carrefour/muslo_de_pollo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934293-170-170?v=639251642591170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Patas de pollo x kg",
@@ -15,16 +24,16 @@
     "category": "carnes",
     "image": "images/carrefour/patas_de_pollo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934193-170-170?v=639251604657600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Pechuga de pollo congelada x kg",
-    "price": 6800.0,
+    "price": 7490.0,
     "market": "zenith",
     "category": "carnes",
     "image": "images/carrefour/pechuga_de_pollo_congelada_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934629-170-170?v=639251651220430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Supremas de pollo x kg",
@@ -33,7 +42,16 @@
     "category": "carnes",
     "image": "images/carrefour/supremas_de_pollo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934191-170-170?v=639251599004670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "Cuarto Trasero El Mercado x kg",
+    "price": 10400.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/cuarto_trasero_el_mercado_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900973-170-170?v=639191383502730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Cuarto trasero al vacio Que Rico x kg",
@@ -42,7 +60,7 @@
     "category": "carnes",
     "image": "images/carrefour/cuarto_trasero_al_vacio_que_rico_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/901008-170-170?v=639191385829200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Muslo El Mercado x kg",
@@ -51,7 +69,7 @@
     "category": "carnes",
     "image": "images/carrefour/muslo_el_mercado_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900977-170-170?v=639191383742900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Muslo de pollo al vacio Que Rico x kg",
@@ -60,7 +78,7 @@
     "category": "carnes",
     "image": "images/carrefour/muslo_de_pollo_al_vacio_que_rico_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900996-170-170?v=639191385064500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Pata de pollo El Mercado x kg",
@@ -69,24 +87,6 @@
     "category": "carnes",
     "image": "images/carrefour/pata_de_pollo_el_mercado_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900980-170-170?v=639191383996530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Pata de pollo al vacio Que Rico x kg",
-    "price": 11500.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/pata_de_pollo_al_vacio_que_rico_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900992-170-170?v=639191384815930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Pechuga El Mercado x kg",
-    "price": 18400.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/pechuga_el_mercado_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900984-170-170?v=639191384247400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   }
 ]

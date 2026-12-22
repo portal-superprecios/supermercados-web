@@ -6,7 +6,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Tendón Envasado al Vacío Congelado Estancias La (Kg)",
@@ -15,7 +15,16 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "Hígado Envasado al Vacío Congelado Estancias La (Kg)",
+    "price": 6990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Carne Picada Envasado al Vacío Best x 500 g.",
@@ -24,7 +33,7 @@
     "category": "carnes",
     "image": "images/laanonima/carne_picada_envasado_al_vacio_best_x_500_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1380.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Preparado para Medallones Estancias La x 500 g.",
@@ -33,7 +42,7 @@
     "category": "hamburguesas",
     "image": "images/laanonima/preparado_para_medallones_estancias_la_x_500_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26925.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Carne Picada E/V Estancias LA x 500 g.",
@@ -42,7 +51,7 @@
     "category": "carnes",
     "image": "images/laanonima/carne_picada_e_v_estancias_la_x_500_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1382.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Mondongo Envasado al Vacío Congelado Estancias La (Kg)",
@@ -51,7 +60,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Riñón Envasado al Vacío Congelado Estancias La (Kg)",
@@ -60,7 +69,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Chinchulín Envasado al Vacío Congelado Estancias La (Kg)",
@@ -69,24 +78,15 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
-    "name": "Carne Picada M. E/V Estancias LA x 500 g.",
-    "price": 10590.0,
-    "market": "aura",
-    "category": "carnes",
-    "image": "images/laanonima/carne_picada_m_e_v_estancias_la_x_500_g.webp",
-    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1381.jpg",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "Asado C/hueso Congelado FB MEATS (Kg)",
-    "price": 11490.0,
+    "name": "Falda con Hueso Congelada Fb Meats (Kg)",
+    "price": 9990.0,
     "market": "aura",
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   }
 ]

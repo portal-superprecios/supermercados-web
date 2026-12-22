@@ -6,7 +6,7 @@
     "category": "all",
     "image": "images/laanonima/cereal_bolitas_de_chocolate_julicroc_x_150_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20916.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
@@ -18,7 +18,31 @@
     "category": "all",
     "image": "images/laanonima/cereal_aritos_frutados_julicroc_x_150_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20917.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Disco de Arroz con Sal sin Tacc Grandiet x 100 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/disco_de_arroz_con_sal_sin_tacc_grandiet_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38687.jpg",
+    "scraped_at": "2026-12-21",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Disco de Arroz Dulce sin Tacc Grandiet x 100 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/disco_de_arroz_dulce_sin_tacc_grandiet_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38700.jpg",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
@@ -30,7 +54,7 @@
     "category": "all",
     "image": "images/laanonima/disco_de_arroz_sin_sal_sin_tacc_grandiet_x_100_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38701.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
@@ -42,7 +66,7 @@
     "category": "all",
     "image": "images/laanonima/premezcla_para_rallado_vegano_natural_pop_x_100_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38008.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
@@ -54,19 +78,7 @@
     "category": "all",
     "image": "images/laanonima/premezcla_para_faina_sin_tacc_natural_pop_x_210g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38005.jpg",
-    "scraped_at": "2026-12-18",
-    "tags": [
-      "sintacc"
-    ]
-  },
-  {
-    "name": "Chips de Batata Frita Nuestros Sabores x 80 g.",
-    "price": 1900.0,
-    "market": "aura",
-    "category": "all",
-    "image": "images/laanonima/chips_de_batata_frita_nuestros_sabores_x_80_g.webp",
-    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24571.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
@@ -78,19 +90,7 @@
     "category": "all",
     "image": "images/laanonima/papas_fritas_sabor_cheddar_julicroc_x_70_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20915.jpg",
-    "scraped_at": "2026-12-18",
-    "tags": [
-      "sintacc"
-    ]
-  },
-  {
-    "name": "Almohaditas Rellena de Avellana sin Tacc Snuks x 90 g.",
-    "price": 2150.0,
-    "market": "aura",
-    "category": "all",
-    "image": "images/laanonima/almohaditas_rellena_de_avellana_sin_tacc_snuks_x_90_g.webp",
-    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29135.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
@@ -102,19 +102,19 @@
     "category": "all",
     "image": "images/laanonima/almohaditas_rellena_de_frutilla_sin_tacc_snuks_x_90_g.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29134.jpg",
-    "scraped_at": "2026-12-18",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]
   },
   {
-    "name": "Barrita Vegana Brownie Laddu Bar x 30 g.",
-    "price": 2200.0,
+    "name": "Almohaditas Rellena de Avellana sin Tacc Snuks x 90 g.",
+    "price": 2150.0,
     "market": "aura",
     "category": "all",
-    "image": "images/laanonima/barrita_vegana_brownie_laddu_bar_x_30_g.webp",
-    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26321.jpg",
-    "scraped_at": "2026-12-18",
+    "image": "images/laanonima/almohaditas_rellena_de_avellana_sin_tacc_snuks_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29135.jpg",
+    "scraped_at": "2026-12-21",
     "tags": [
       "sintacc"
     ]

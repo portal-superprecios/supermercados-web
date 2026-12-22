@@ -6,7 +6,16 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/hamburguesa_union_ganadera_finitas_2_un.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27884_1754971256689abc78d8a083.32195972.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "name": "HAMBURGUESA PATY FINITA 2 UN",
+    "price": 2189.89,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_paty_finita_2_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15814_3.jpg",
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "MEDALLON PATY EXPRESS 2X55 GR",
@@ -15,7 +24,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/medallon_paty_express_2x55_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21983_173889964367a580bb278ac3.13262478.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "MEDALLONES CHAMPION ESTUCHE 4 UN",
@@ -24,16 +33,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/medallones_champion_estuche_4_un.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26762_17843457146a5af47275b791.29172869.jpg",
-    "scraped_at": "2026-12-18"
-  },
-  {
-    "name": "HAMBURGUESA PATY FINITA 2 UN",
-    "price": 3399.89,
-    "market": "maxiconsumo",
-    "category": "hamburguesas",
-    "image": "images/maxiconsumo/hamburguesa_paty_finita_2_un.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15814_3.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "MEDALLONES 214 ESTUCHE 4 un",
@@ -42,7 +42,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/medallones_214_estuche_4_un.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26761_17843457146a5af472694362.17736645.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "HAMBURGUESA PATY DE CANCHA 2X125 GR",
@@ -51,7 +51,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/hamburguesa_paty_de_cancha_2x125_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28249_17211894206697442cc077a0.00238795.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "HAMBURGUESA SWIFT CASERA 2 UN",
@@ -60,7 +60,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/hamburguesa_swift_casera_2_un.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26384_1.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "HAMBURGUESA UNION GANADERA PARRILLERAS 2 UN",
@@ -69,7 +69,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/hamburguesa_union_ganadera_parrilleras_2_un.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28377_177708932569ec3b2d0be2c5.36172307.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "HAMBURGUESA UNION GANADERA SUPER GIGANTES 2 UN",
@@ -78,7 +78,7 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/hamburguesa_union_ganadera_super_gigantes_2_un.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27886_177708932569ec3b2d48adf0.11559081.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "HAMBURGUESA PATY EST 4 UNID 72 GR",
@@ -87,6 +87,6 @@
     "category": "hamburguesas",
     "image": "images/maxiconsumo/hamburguesa_paty_est_4_unid_72_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26771.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   }
 ]

@@ -6,7 +6,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Pollo Congelado San Sebastian (Kg)",
@@ -15,7 +15,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Alas Enteras 405(P) La Anonima (Kg)",
@@ -24,7 +24,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Pollo Fresco Pollolin (Kg)",
@@ -33,7 +33,7 @@
     "category": "carnes",
     "image": "images/laanonima/pollo_fresco_pollolin_kg.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2324.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Pollo Fresco La Anónima (Kg)",
@@ -42,7 +42,7 @@
     "category": "carnes",
     "image": "images/laanonima/pollo_fresco_la_anonima_kg.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2330.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Cuarto Trasero de Pollo La Anónima (Kg)",
@@ -51,7 +51,7 @@
     "category": "carnes",
     "image": "images/laanonima/cuarto_trasero_de_pollo_la_anonima_kg.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1624.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Muslo Congelado Iqf San Sebastian (Kg)",
@@ -60,7 +60,7 @@
     "category": "carnes",
     "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
     "image_url": "",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Muslo de Pollo La Anónima (Kg)",
@@ -69,7 +69,7 @@
     "category": "carnes",
     "image": "images/laanonima/muslo_de_pollo_la_anonima_kg.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1644.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "PataMuslo de Pollo La Anónima (Kg)",
@@ -78,7 +78,7 @@
     "category": "carnes",
     "image": "images/laanonima/patamuslo_de_pollo_la_anonima_kg.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1627.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   },
   {
     "name": "Pollo Refrigerado Bandeja Pollolin (Kg)",
@@ -87,6 +87,6 @@
     "category": "carnes",
     "image": "images/laanonima/pollo_refrigerado_bandeja_pollolin_kg.webp",
     "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26796.jpg",
-    "scraped_at": "2026-12-18"
+    "scraped_at": "2026-12-21"
   }
 ]
