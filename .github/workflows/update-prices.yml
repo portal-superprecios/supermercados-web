@@ -1,0 +1,154 @@
+name: Actualizar precios cada 3 días
+
+on:
+  schedule:
+    # Corre cada 3 días a las 06:00 UTC (03:00 AM hora Argentina)
+    - cron: "0 6 */3 * *"
+  workflow_dispatch:
+    inputs:
+      market:
+        description: "Supermercado a actualizar"
+        type: choice
+        required: false
+        default: "all"
+        options:
+          - all
+          - carrefour
+          - changomas
+          - laanonima
+          - vea
+          - maxiconsumo
+      category:
+        description: "Categoría opcional para prueba rápida (ej: aceite, sal)"
+        type: string
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      markets: ${{ steps.set-matrix.outputs.markets }}
+    steps:
+      - id: set-matrix
+        shell: bash
+        run: |
+          MARKET="${{ github.event.inputs.market || 'all' }}"
+          if [ "$MARKET" = "all" ] || [ -z "$MARKET" ]; then
+            echo 'markets=["carrefour","changomas","laanonima","vea","maxiconsumo"]' >> "$GITHUB_OUTPUT"
+          else
+            echo "markets=[\"$MARKET\"]" >> "$GITHUB_OUTPUT"
+          fi
+
+  scrape:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        market: ${{ fromJson(needs.prepare.outputs.markets) }}
+
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependencias Python
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Instalar navegadores para Scrapling y Playwright
+        run: |
+          playwright install --with-deps chromium
+          scrapling install || true
+
+      - name: Ejecutar scraper (${{ matrix.market }})
+        run: |
+          CAT="${{ github.event.inputs.category }}"
+          if [ -n "$CAT" ]; then
+            python scraper.py --market "${{ matrix.market }}" --category "$CAT" --no-delay --skip-rebuild
+          else
+            python scraper.py --market "${{ matrix.market }}" --skip-rebuild
+          fi
+
+      - name: Preparar artefacto de salida
+        if: always()
+        shell: bash
+        run: |
+          MARKET="${{ matrix.market }}"
+          if [ -d "datos_json/$MARKET" ]; then
+            mkdir -p "ci_artifact/datos_json" "ci_artifact/images"
+            cp -r "datos_json/$MARKET" "ci_artifact/datos_json/"
+            if [ -f "datos_json/$MARKET.json" ]; then
+              cp "datos_json/$MARKET.json" "ci_artifact/datos_json/"
+            fi
+            if [ -d "images/$MARKET" ]; then
+              cp -r "images/$MARKET" "ci_artifact/images/"
+            fi
+          fi
+
+      - name: Subir JSON e imágenes de ${{ matrix.market }}
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scraped-${{ matrix.market }}
+          if-no-files-found: ignore
+          path: ci_artifact
+
+  merge-and-deploy:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Descargar resultados de todos los supermercados
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          merge-multiple: true
+          path: .
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias mínimas para reconstruir JSON
+        run: pip install pillow requests
+
+      - name: Reconstruir products.json y data/ conservando historial
+        run: python scraper.py --rebuild-only
+
+      - name: Guardar cambios en GitHub (actualiza GitHub Pages)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.json data/ datos_json/ images/
+          if git diff --staged --quiet; then
+            echo "Sin cambios nuevos para subir."
+          else
+            git commit -m "chore: actualización automática de precios ($(date -u +%Y-%m-%d)) [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi

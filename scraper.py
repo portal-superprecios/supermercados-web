@@ -805,6 +805,7 @@ def main() -> None:
     parser.add_argument("--max-products", type=int, help="Sobrescribir cantidad de productos por URL")
     parser.add_argument("--no-delay", action="store_true", help="Sin pausa aleatoria entre URLs")
     parser.add_argument("--rebuild-only", action="store_true", help="Solo reconstruir JSON web sin scrapear")
+    parser.add_argument("--skip-rebuild", action="store_true", help="Scrapear sin reconstruir products.json ni data/")
     args = parser.parse_args()
 
     with open(args.config, "r", encoding="utf-8") as f:
@@ -857,7 +858,8 @@ def main() -> None:
 
         log(f"\nResumen scraping: {ok_count} OK / {err_count} errores")
 
-    rebuild_web_database(settings)
+    if not args.skip_rebuild:
+        rebuild_web_database(settings)
 
 
 if __name__ == "__main__":
