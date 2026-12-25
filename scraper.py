@@ -24,6 +24,7 @@ import random
 import re
 import sys
 import time
+import traceback
 import unicodedata
 from pathlib import Path
 from typing import Any
@@ -843,6 +844,7 @@ def main() -> None:
                 ok_count += 1
             except Exception as exc:
                 log(f"  ❌ Error en {mkey}/{target['id']}: {exc}")
+                traceback.print_exc()
                 err_count += 1
 
             if idx < len(jobs) and not args.no_delay:
@@ -857,6 +859,17 @@ def main() -> None:
                 json.dump(items, f, ensure_ascii=False, indent=2)
 
         log(f"\nResumen scraping: {ok_count} OK / {err_count} errores")
+
+        summary_file = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary_file:
+            total_items = sum(len(v) for v in market_results.values())
+            mkts = ", ".join(market_results.keys()) or "ninguno"
+            with open(summary_file, "a", encoding="utf-8") as sf:
+                sf.write(f"### Scraping ({mkts})\n- Tareas OK: **{ok_count}**\n- Errores: **{err_count}**\n- Productos extraídos: **{total_items}**\n\n")
+
+        if ok_count == 0 and err_count > 0:
+            log("❌ Todas las tareas de scraping fallaron; abortando con código 1.")
+            sys.exit(1)
 
     if not args.skip_rebuild:
         rebuild_web_database(settings)

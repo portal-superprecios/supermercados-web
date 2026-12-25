@@ -74,8 +74,13 @@ jobs:
 
       - name: Instalar navegadores para Scrapling y Playwright
         run: |
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
           playwright install --with-deps chromium
           scrapling install || true
+
+      - name: Verificar que Chromium inicia correctamente
+        run: |
+          python -c "from scrapling.fetchers import DynamicFetcher; r = DynamicFetcher.fetch('https://example.com', headless=True, timeout=15000); print('SMOKE_TEST_STATUS:', r.status)"
 
       - name: Ejecutar scraper (${{ matrix.market }})
         run: |
@@ -87,7 +92,7 @@ jobs:
           fi
 
       - name: Preparar artefacto de salida
-        if: always()
+        if: success()
         shell: bash
         run: |
           MARKET="${{ matrix.market }}"
@@ -103,7 +108,7 @@ jobs:
           fi
 
       - name: Subir JSON e imágenes de ${{ matrix.market }}
-        if: always()
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: scraped-${{ matrix.market }}
@@ -147,8 +152,10 @@ jobs:
           git add products.json data/ datos_json/ images/
           if git diff --staged --quiet; then
             echo "Sin cambios nuevos para subir."
+            echo "### Sin cambios nuevos para subir" >> "$GITHUB_STEP_SUMMARY"
           else
-            git commit -m "chore: actualización automática de precios ($(date -u +%Y-%m-%d)) [skip ci]"
+            git commit -m "chore: actualización automática de precios ($(date -u +%Y-%m-%d))"
             git pull --rebase origin main
             git push origin main
+            echo "### Precios actualizados y subidos a main" >> "$GITHUB_STEP_SUMMARY"
           fi
