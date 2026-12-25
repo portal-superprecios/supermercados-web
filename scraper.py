@@ -688,6 +688,7 @@ def rebuild_web_database(settings: dict[str, Any]) -> None:
             log(f"⚠ No se pudo leer {products_path}: {exc}")
 
     # 2. Merge fresh JSONs from datos_json/<market>/<target>.json
+    latest_scraped_at = ""
     if raw_json_dir.exists():
         for json_file in sorted(glob.glob(str(raw_json_dir / "*" / "*.json"))):
             try:
@@ -702,6 +703,8 @@ def rebuild_web_database(settings: dict[str, Any]) -> None:
 
                     key = f"{name.lower()}__{market}"
                     date_str = item.get("scraped_at") or today_str
+                    if date_str > latest_scraped_at:
+                        latest_scraped_at = date_str
                     img = str(item.get("image", "")).replace("\\", "/") or FALLBACK_IMAGE
                     cat = item.get("category", "all")
 
@@ -783,7 +786,7 @@ def rebuild_web_database(settings: dict[str, Any]) -> None:
         json.dump(sintacc_items, f, ensure_ascii=False, separators=(",", ":"))
 
     meta = {
-        "lastUpdate": latest_date or today_str,
+        "lastUpdate": max(latest_date, latest_scraped_at) or today_str,
         "totalProducts": len(all_products),
         "markets": market_counts,
         "categories": {cat: len(items) for cat, items in sorted(by_category.items())},

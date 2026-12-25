@@ -145,7 +145,7 @@ async function ensureFullCatalog() {
     if (fullCatalogLoaded) return products;
     if (fullCatalogPromise) return fullCatalogPromise;
 
-    fullCatalogPromise = fetch('products.json')
+    fullCatalogPromise = fetch('products.json', { cache: 'no-store' })
         .then(res => {
             if (!res.ok) throw new Error('No se pudo cargar products.json');
             return res.json();
@@ -168,7 +168,7 @@ async function fetchCategoryChunk(cat) {
     const safeCat = cat === 'pañales' ? 'panales' : cat;
     if (categoryCache.has(safeCat)) return categoryCache.get(safeCat);
 
-    const res = await fetch(`data/categories/${encodeURIComponent(safeCat)}.json`);
+    const res = await fetch(`data/categories/${encodeURIComponent(safeCat)}.json`, { cache: 'no-store' });
     if (!res.ok) return ensureFullCatalog();
     const items = await res.json();
     categoryCache.set(safeCat, items);
@@ -182,7 +182,7 @@ async function loadInitialData() {
 
     try {
         // 1. Carga inmediata de metadatos y ofertas (~2 KB)
-        const metaRes = await fetch('data/meta.json');
+        const metaRes = await fetch('data/meta.json', { cache: 'no-store' });
         if (metaRes.ok) {
             const meta = await metaRes.json();
             latestScrapingDate = meta.lastUpdate || '';

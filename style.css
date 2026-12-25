@@ -1275,3 +1275,25 @@ footer {
         transform: translateX(-100vw);
     }
 }
+
+/* Badge visible de última actualización en el Hero */
+.hero-content .last-update-badge {
+    font-size: 0.95rem;
+    color: #ecfdf5;
+    margin-top: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: rgba(8, 10, 31, 0.78);
+    backdrop-filter: blur(8px);
+    padding: 0.45rem 1.15rem;
+    border-radius: 999px;
+    border: 1px solid rgba(16, 185, 129, 0.55);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.hero-content .last-update-badge:empty {
+    display: none;
+}
