@@ -6,7 +6,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_mirinda_naranja_2_25l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235539-230-230?v=637860988576370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Gaseosa Mirinda Sabor Manzana 2.25 L",
@@ -15,7 +15,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_mirinda_sabor_manzana_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/299206-230-230?v=638301622085230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Gaseosa Crush Sin Azúcar Lima-Limón 2,25 L",
@@ -24,25 +24,25 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_crush_sin_azucar_lima_limon_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273235-230-230?v=638924436350070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Gaseosa Crush Sin Azúcares Naranja 2,25 L",
-    "price": 2260.15,
+    "name": "Gaseosa Cunnington Lima 2.25 L",
+    "price": 2264.25,
     "market": "terra",
     "category": "gaseosas",
-    "image": "images/changomas/gaseosa_crush_sin_azucares_naranja_2_25_l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273232-230-230?v=638924436829100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/changomas/gaseosa_cunnington_lima_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306439-230-230?v=638355837999430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Gaseosa Crush Pomelo Amarillo 2.25 L",
-    "price": 2260.15,
+    "name": "Gaseosa Cunnington Pomelo Suave 2.25 L",
+    "price": 2499.0,
     "market": "terra",
     "category": "gaseosas",
-    "image": "images/changomas/gaseosa_crush_pomelo_amarillo_2_25_l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273234-230-230?v=638924436163230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/changomas/gaseosa_cunnington_pomelo_suave_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306440-230-230?v=638355838001470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Gaseosa Pepsi Black Sin Azúcar 2 L",
@@ -51,7 +51,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_pepsi_black_sin_azucar_2_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/336625-230-230?v=638647756185470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Gaseosa Coca Cola Original 354ml",
@@ -60,25 +60,25 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_coca_cola_original_354ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287178-230-230?v=638229801808970000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Gaseosa Coca Cola Zero 354ml",
-    "price": 2809.0,
+    "name": "Gaseosa Lima Limón 7up Sin Azúcar 1.5 L",
+    "price": 2999.25,
     "market": "terra",
     "category": "gaseosas",
-    "image": "images/changomas/gaseosa_coca_cola_zero_354ml.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296109-230-230?v=638291901736670000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/changomas/gaseosa_lima_limon_7up_sin_azucar_1_5_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/329238-230-230?v=638573889705600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Gaseosa Pritty Limón 2.25l",
-    "price": 2899.0,
+    "name": "Agua Tónica Paso De Los Toros 1.5 L",
+    "price": 2999.25,
     "market": "terra",
     "category": "gaseosas",
-    "image": "images/changomas/gaseosa_pritty_limon_2_25l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/400839-230-230?v=639334766220200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/changomas/agua_tonica_paso_de_los_toros_1_5_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273672-230-230?v=638121693876700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Gaseosa Coca Cola Original Menos Azúcares 1,25l",
@@ -87,6 +87,6 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_coca_cola_original_menos_azucares_1_25l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342363-230-230?v=638697040144930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

@@ -6,7 +6,16 @@
     "category": "cereales",
     "image": "images/vea/barra_de_cereal_flow_yogur_27gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917699-230-138?v=639162684920030000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Barra de Cereal Sabor Manzana Verde 21 Grs Flow",
+    "price": 980.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_de_cereal_sabor_manzana_verde_21_grs_flow.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917697-230-138?v=639162684089430000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Barra Yoghurt Light Flow Cereal 24 Gr",
@@ -15,7 +24,7 @@
     "category": "cereales",
     "image": "images/vea/barra_yoghurt_light_flow_cereal_24_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/885065-230-138?v=638947776369000000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Barra de Cereal Sabor Almendras con piso de chocolate 30 Grs Flow",
@@ -24,7 +33,7 @@
     "category": "cereales",
     "image": "images/vea/barra_de_cereal_sabor_almendras_con_piso_de_chocolate_30_grs.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917705-230-138?v=639162686279030000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Barra De Cereal Flow Almendras 30gr",
@@ -33,7 +42,7 @@
     "category": "cereales",
     "image": "images/vea/barra_de_cereal_flow_almendras_30gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917700-230-138?v=639162685974570000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Barras de Cereal Sabor Avellanas y Arándanos 30 Grs Flow",
@@ -42,7 +51,16 @@
     "category": "cereales",
     "image": "images/vea/barras_de_cereal_sabor_avellanas_y_arandanos_30_grs_flow.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917706-230-138?v=639162686570070000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Copos De Maíz Tradicionales Granix 160 Gr",
+    "price": 1790.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/copos_de_maiz_tradicionales_granix_160_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/915525-230-138?v=639148023114130000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Barra De Avena, Cacao Y Chocolate 40 Gr Integra",
@@ -51,7 +69,7 @@
     "category": "cereales",
     "image": "images/vea/barra_de_avena_cacao_y_chocolate_40_gr_integra.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/883394-230-138?v=638935797773770000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Barra De Avena Caju Y Arándanos 41 Gr Integra",
@@ -60,7 +78,7 @@
     "category": "cereales",
     "image": "images/vea/barra_de_avena_caju_y_arandanos_41_gr_integra.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/883398-230-138?v=638935797792530000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Copos De Maíz Granix Skarchitos 240 Gr",
@@ -69,24 +87,6 @@
     "category": "cereales",
     "image": "images/vea/copos_de_maiz_granix_skarchitos_240_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/195456-230-138?v=636383565463870000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "Copos De Maiz 150 Grs Cuisine & Co",
-    "price": 2190.0,
-    "market": "lumina",
-    "category": "cereales",
-    "image": "images/vea/copos_de_maiz_150_grs_cuisine_co.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/783913-230-138?v=638215763574830000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "Barra Proteica Sabor Maní y Chocolate 45 Grs Integra",
-    "price": 2590.0,
-    "market": "lumina",
-    "category": "cereales",
-    "image": "images/vea/barra_proteica_sabor_mani_y_chocolate_45_grs_integra.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904439-230-138?v=639113552809700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

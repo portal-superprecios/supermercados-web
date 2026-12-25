@@ -1,21 +1,12 @@
 [
   {
-    "name": "Asado de Novillo x kg",
-    "price": 10990.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/asado_de_novillo_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907430-170-170?v=639205077807130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
     "name": "Osobuco de Novillo x kg",
     "price": 11200.0,
     "market": "zenith",
     "category": "carnes",
     "image": "images/carrefour/osobuco_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910263-170-170?v=639215431885300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Picada especial de Novillito x kg",
@@ -24,7 +15,16 @@
     "category": "carnes",
     "image": "images/carrefour/picada_especial_de_novillito_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907440-170-170?v=639205081899800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Asado de Novillo x kg",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/asado_de_novillo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907430-170-170?v=639205077807130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Matambre x kg",
@@ -33,7 +33,7 @@
     "category": "carnes",
     "image": "images/carrefour/matambre_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/933830-170-170?v=639250935606800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Tapa de asado de Novillo x kg",
@@ -42,7 +42,7 @@
     "category": "carnes",
     "image": "images/carrefour/tapa_de_asado_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910314-170-170?v=639215504365700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Roast Beef de Novillo x kg",
@@ -51,7 +51,7 @@
     "category": "carnes",
     "image": "images/carrefour/roast_beef_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910296-170-170?v=639215456081070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Paleta de Novillo x kg",
@@ -60,7 +60,7 @@
     "category": "carnes",
     "image": "images/carrefour/paleta_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910264-170-170?v=639215432765730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Bife ancho de Novillo x kg",
@@ -69,7 +69,7 @@
     "category": "carnes",
     "image": "images/carrefour/bife_ancho_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907131-170-170?v=639205059863670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Milanesa bola de lomo de Novillo x kg",
@@ -78,7 +78,7 @@
     "category": "carnes",
     "image": "images/carrefour/milanesa_bola_de_lomo_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910220-170-170?v=639215415616130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Milanesa de cuadrada de Novillo x kg",
@@ -87,6 +87,6 @@
     "category": "carnes",
     "image": "images/carrefour/milanesa_de_cuadrada_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910230-170-170?v=639215419951130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

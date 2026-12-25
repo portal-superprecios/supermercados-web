@@ -1,39 +1,21 @@
 [
   {
-    "name": "Maní Salado Sin Piel Mani King 100 Gr",
-    "price": 1390.0,
-    "market": "lumina",
-    "category": "snacks",
-    "image": "images/vea/mani_salado_sin_piel_mani_king_100_gr.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/788483-230-138?v=638253790004330000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
     "name": "Snacks Xplosion 49 Grs Takis",
     "price": 1423.5,
     "market": "lumina",
     "category": "snacks",
     "image": "images/vea/snacks_xplosion_49_grs_takis.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/870642-230-138?v=638848210459470000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Palitos Salados 120 Grs Cuisine y Co",
-    "price": 1423.5,
-    "market": "lumina",
-    "category": "snacks",
-    "image": "images/vea/palitos_salados_120_grs_cuisine_y_co.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/791441-230-138?v=638288337966300000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "Galletitas Saladix Jamón 100 Gr",
+    "name": "Palitos Salados Krachitos 110 Gr",
     "price": 2190.0,
     "market": "lumina",
     "category": "snacks",
-    "image": "images/vea/galletitas_saladix_jamon_100_gr.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/850954-230-138?v=638711779518930000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/vea/palitos_salados_krachitos_110_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/767068-230-138?v=638110353761500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Papas Fritas Lays Clásicas 40 G",
@@ -42,7 +24,7 @@
     "category": "snacks",
     "image": "images/vea/papas_fritas_lays_clasicas_40_g.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/826817-230-138?v=638556933777600000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Nachos Sabor Queso 40 Grs Doritos",
@@ -51,7 +33,7 @@
     "category": "snacks",
     "image": "images/vea/nachos_sabor_queso_40_grs_doritos.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/826818-230-138?v=638556933780700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Papas Crema Y Ciboulette X 82 Gr Quento",
@@ -60,7 +42,7 @@
     "category": "snacks",
     "image": "images/vea/papas_crema_y_ciboulette_x_82_gr_quento.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/865990-230-138?v=638816457739830000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Papas Jamón Serrano X 82 Gr Quento",
@@ -69,16 +51,16 @@
     "category": "snacks",
     "image": "images/vea/papas_jamon_serrano_x_82_gr_quento.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/865989-230-138?v=638816457736700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Papas Fritas Sabor Clásicas 92 Grs Quento Snacks",
+    "name": "Papas Fritas Sabor Ketchup 82 Grs Quento Snacks",
     "price": 2690.0,
     "market": "lumina",
     "category": "snacks",
-    "image": "images/vea/papas_fritas_sabor_clasicas_92_grs_quento_snacks.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/865991-230-138?v=638816457743270000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/vea/papas_fritas_sabor_ketchup_82_grs_quento_snacks.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/865992-230-138?v=638816457748100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Papas Fritas Clasicas X 160 Grs Quento Snacks",
@@ -87,6 +69,24 @@
     "category": "snacks",
     "image": "images/vea/papas_fritas_clasicas_x_160_grs_quento_snacks.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/902269-230-138?v=639094557781330000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Papas Fritas Sabor Original 37 Grs Pringles",
+    "price": 2990.0,
+    "market": "lumina",
+    "category": "snacks",
+    "image": "images/vea/papas_fritas_sabor_original_37_grs_pringles.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/816299-230-138?v=638470644684800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Snack Doritos Dinamita Flamin' Hot 82 G",
+    "price": 3290.0,
+    "market": "lumina",
+    "category": "snacks",
+    "image": "images/vea/snack_doritos_dinamita_flamin_hot_82_g.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/858361-230-138?v=638768721976770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   }
 ]

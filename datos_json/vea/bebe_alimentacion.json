@@ -6,7 +6,7 @@
     "category": "pañales",
     "image": "images/vea/queso_reggianito_rallado_la_serenisima_35gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/869589-230-138?v=638842270156400000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Queso Crema Blanco 290 Grs La Serenísima Clásico",
@@ -15,24 +15,24 @@
     "category": "pañales",
     "image": "images/vea/queso_crema_blanco_290_grs_la_serenisima_clasico.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/934145-230-138?v=639281149599700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Queso Crema Blanco x 290 Grs La Serenísima Clásico",
-    "price": 2890.0,
+    "name": "Queso Crema Blanco Balance 0.5 Kg Casancrem",
+    "price": 7192.5,
     "market": "lumina",
     "category": "pañales",
-    "image": "images/vea/queso_crema_blanco_x_290_grs_la_serenisima_clasico.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/934147-230-138?v=639281150096330000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/vea/queso_crema_blanco_balance_0_5_kg_casancrem.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/906544-230-138?v=639123989654330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Queso Super Crem 1/4 Horma Mínimo 1 Kg Mayorista",
+    "name": "Queso Cremoso SUPERCREM",
     "price": 8490.0,
     "market": "lumina",
     "category": "pañales",
-    "image": "images/vea/queso_super_crem_1_4_horma_minimo_1_kg_mayorista.webp",
+    "image": "images/vea/queso_cremoso_supercrem.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/887716-230-138?v=638969169781630000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

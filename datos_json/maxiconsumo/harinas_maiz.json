@@ -6,7 +6,7 @@
     "category": "harinas",
     "image": "images/maxiconsumo/harina_de_maiz_marolio_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24377_174244295567db91cb0ec805.32663573.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "POLENTA MAROLIO 500 GR",
@@ -15,7 +15,7 @@
     "category": "harinas",
     "image": "images/maxiconsumo/polenta_marolio_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19064_174244294667db91c2221d95.70743281.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "POLENTA MAROLIO 750 gr",
@@ -24,42 +24,33 @@
     "category": "harinas",
     "image": "images/maxiconsumo/polenta_marolio_750_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27358_174244295867db91ce2b7a83.48274216.jpg",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "HARINA DE MAIZ MAROLIO MAIZ 1 KG",
-    "price": 1349.9,
-    "market": "maxiconsumo",
-    "category": "harinas",
-    "image": "images/maxiconsumo/harina_de_maiz_marolio_maiz_1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24433_174244295567db91cb1b6718.90072576.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "POLENTA PRESTOPRONTA ESPINACA 250 gr",
-    "price": 1549.89,
+    "price": 1649.9,
     "market": "maxiconsumo",
     "category": "harinas",
     "image": "images/maxiconsumo/polenta_prestopronta_espinaca_250_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15447.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "POLENTA PRESTOPRONTA 490 GR",
-    "price": 1699.89,
+    "price": 1749.89,
     "market": "maxiconsumo",
     "category": "harinas",
     "image": "images/maxiconsumo/polenta_prestopronta_490_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/1/1168_1728964552670de7c8de3aa9.20495264.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "POLENTA PRESTOPRONTA 730 GR",
-    "price": 2399.89,
+    "price": 2549.89,
     "market": "maxiconsumo",
     "category": "harinas",
     "image": "images/maxiconsumo/polenta_prestopronta_730_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/1/1169.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

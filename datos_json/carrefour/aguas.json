@@ -6,25 +6,16 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineralizada_sin_gas_cellier_favaloro_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821619-170-170?v=639083181510400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "Agua mineralizada con gas Cellier Favaloro 2 lts",
-    "price": 1170.0,
-    "market": "zenith",
-    "category": "aguas",
-    "image": "images/carrefour/agua_mineralizada_con_gas_cellier_favaloro_2_lts.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822924-170-170?v=639083181869000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Soda Manaos sifón 2 lts",
     "price": 1560.0,
     "market": "zenith",
     "category": "aguas",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
-    "image_url": "",
-    "scraped_at": "2026-12-21"
+    "image": "images/carrefour/soda_manaos_sifon_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/891276-170-170?v=639168654314870000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Agua mineral sin gas Carrefour Classic 2 lts",
@@ -33,16 +24,16 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineral_sin_gas_carrefour_classic_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821568-170-170?v=639083181499770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Agua mineral sin gas Villa del Sur 2,25 lts",
     "price": 1754.35,
     "market": "zenith",
     "category": "aguas",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
-    "image_url": "",
-    "scraped_at": "2026-12-21"
+    "image": "images/carrefour/agua_mineral_sin_gas_villa_del_sur_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939569-170-170?v=639258552395600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Soda Carrefour Classic sifón 2 lts",
@@ -51,7 +42,7 @@
     "category": "aguas",
     "image": "images/carrefour/soda_carrefour_classic_sifon_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822766-170-170?v=639083181838400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Agua saborizada limoneto H2OH con gas 2,25 lts",
@@ -60,7 +51,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_saborizada_limoneto_h2oh_con_gas_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308966-170-170?v=638146793786800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Agua saborizada citrus H2OH con gas 2,25 lts",
@@ -69,7 +60,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_saborizada_citrus_h2oh_con_gas_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308969-170-170?v=638146793790100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Soda saldan sifón 2 lts",
@@ -78,7 +69,7 @@
     "category": "aguas",
     "image": "images/carrefour/soda_saldan_sifon_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823091-170-170?v=639083181889830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Agua mineralizada sin gas Glaciar bajo sodio 2 lts",
@@ -87,6 +78,15 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineralizada_sin_gas_glaciar_bajo_sodio_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821219-170-170?v=639126407341430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Agua saborizada de pera Aquarius 2,25 lts",
+    "price": 3000.0,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_saborizada_de_pera_aquarius_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/332328-170-170?v=638211437920170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-25"
   }
 ]

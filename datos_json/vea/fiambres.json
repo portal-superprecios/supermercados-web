@@ -6,7 +6,7 @@
     "category": "fiambres",
     "image": "images/vea/salame_bocatti_feteado_70_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904148-230-138?v=639111896861900000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Salame Fuet Doina 150 Gr",
@@ -15,7 +15,7 @@
     "category": "fiambres",
     "image": "images/vea/salame_fuet_doina_150_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/793407-230-138?v=638303025676200000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Leberwurst Paladini 250 Gr",
@@ -24,7 +24,7 @@
     "category": "fiambres",
     "image": "images/vea/leberwurst_paladini_250_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/178414-230-138?v=636383362797500000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Salame Bocatti Feteado 100 Gr",
@@ -33,7 +33,16 @@
     "category": "fiambres",
     "image": "images/vea/salame_bocatti_feteado_100_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904150-230-138?v=639111897294030000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Salame Fuet Bocatti 130 Gr",
+    "price": 6690.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/salame_fuet_bocatti_130_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904152-230-138?v=639111898020900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Jamón Cocido Premium Feteado 150 Grs Paladini",
@@ -42,7 +51,7 @@
     "category": "fiambres",
     "image": "images/vea/jamon_cocido_premium_feteado_150_grs_paladini.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/565566-230-138?v=637124517073500000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Jamón Cocido Bocatti Feteado 130 Gr",
@@ -51,7 +60,7 @@
     "category": "fiambres",
     "image": "images/vea/jamon_cocido_bocatti_feteado_130_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904142-230-138?v=639111893250800000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Jamon Cocido Fetas Finas 200 Grs Paladini",
@@ -60,33 +69,24 @@
     "category": "fiambres",
     "image": "images/vea/jamon_cocido_fetas_finas_200_grs_paladini.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/881228-230-138?v=638918376642030000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Salame Lario Milan 100 G",
-    "price": 13900.0,
-    "market": "lumina",
-    "category": "fiambres",
-    "image": "images/vea/salame_lario_milan_100_g.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/641685-230-138?v=637558681059330000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "Jamón Cocido Tripack Máxima X Kg",
+    "name": "Jam¾n cocido tripack M?XIMA",
     "price": 14900.0,
     "market": "lumina",
     "category": "fiambres",
-    "image": "images/vea/jamon_cocido_tripack_maxima_x_kg.webp",
+    "image": "images/vea/jam34n_cocido_tripack_m_xima.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/824181-230-138?v=638512329651300000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Fiambre De Cerdo Cocido Campo Austral Kg",
-    "price": 17990.0,
+    "name": "Jamón Crudo Fetas Finas x 120 Grs Paladini",
+    "price": 16590.0,
     "market": "lumina",
     "category": "fiambres",
-    "image": "images/vea/fiambre_de_cerdo_cocido_campo_austral_kg.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/583047-230-138?v=637234676476300000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/vea/jamon_crudo_fetas_finas_x_120_grs_paladini.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/664087-230-138?v=637667348465800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   }
 ]

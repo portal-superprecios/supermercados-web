@@ -6,7 +6,7 @@
     "category": "aceite",
     "image": "images/carrefour/vinagre_de_alcohol_alcazar_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887367-170-170?v=639161134203500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Vinagre de alcohol Carrefour classic 1 l.",
@@ -15,7 +15,7 @@
     "category": "aceite",
     "image": "images/carrefour/vinagre_de_alcohol_carrefour_classic_1_l.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386610-170-170?v=638318705173300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Vinagre de alcohol Menoyo 1 lt",
@@ -24,7 +24,16 @@
     "category": "aceite",
     "image": "images/carrefour/vinagre_de_alcohol_menoyo_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887361-170-170?v=639161131806770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Jugo de limón Minerva pet 500 cc.",
+    "price": 2850.0,
+    "market": "zenith",
+    "category": "aceite",
+    "image": "images/carrefour/jugo_de_limon_minerva_pet_500_cc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887355-170-170?v=639161129861770000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Aceite en aerosol Natura 120 cc",
@@ -33,7 +42,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_en_aerosol_natura_120_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887336-170-170?v=639161112420600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Aceite de girasol Carrefour Classic alto omega pet 900 cc",
@@ -42,7 +51,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_carrefour_classic_alto_omega_pet_900_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/603859-170-170?v=638700617422870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Aceite en aerosol Carrefour classic girasol 150 cc",
@@ -51,7 +60,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_en_aerosol_carrefour_classic_girasol_150_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386710-170-170?v=638318705632130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Aceite de girasol Cocinero 900 cc",
@@ -60,16 +69,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_cocinero_900_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914020-170-170?v=639222230580230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "Aceite de girasol Cañuelas 900 cc",
-    "price": 4399.0,
-    "market": "zenith",
-    "category": "aceite",
-    "image": "images/carrefour/aceite_de_girasol_canuelas_900_cc.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/884090-170-170?v=639159346764070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Aceite de girasol Natura 900 cc",
@@ -78,7 +78,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_natura_900_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/884089-170-170?v=639159346616130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Aceite de girasol alto omega Carrefour Classic pet 1.5 lts",
@@ -87,6 +87,6 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_alto_omega_carrefour_classic_pet_1_5_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/985417-170-170?v=639300875881270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

@@ -6,7 +6,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/leberwurst_la_casona_200_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26453_17704362526986b69c05f4e6.37504481.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "SALAME LA CASONA PEPPERONI 180 GR",
@@ -15,7 +15,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/salame_la_casona_pepperoni_180_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27026.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "SALAMIN LA CASONA PICADO FINO AV 180 gr",
@@ -24,16 +24,43 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/salamin_la_casona_picado_fino_av_180_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26071_17704362516986b69bda7c98.95573556.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "FIAMBRE DE CERDO LARIO FETEADO 150 GR",
+    "price": 3299.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_de_cerdo_lario_feteado_150_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24164.jpg",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "SALCHICHON 214 CON JAMON 280 GR",
-    "price": 3819.9,
+    "price": 3999.9,
     "market": "maxiconsumo",
     "category": "fiambres",
     "image": "images/maxiconsumo/salchichon_214_con_jamon_280_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27194_17843457146a5af472896525.34811068.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "JAMON COCIDO LARIO COCIDO FETEADO 150 GR",
+    "price": 4499.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/jamon_cocido_lario_cocido_feteado_150_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15079.jpg",
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "SALAME LARIO MILAN FETEADO 150 GR",
+    "price": 4999.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/salame_lario_milan_feteado_150_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15089.jpg",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "FIAMBRE LA RESIDENCIA RECTANGULAR 1 kg",
@@ -42,51 +69,24 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/fiambre_la_residencia_rectangular_1_kg.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27274.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "FIAMBRE PARA EMPAREDADOS LA CASONA1 KG",
-    "price": 6299.89,
+    "name": "BONDIOLA LARIO FETEADA 120 GR",
+    "price": 6499.89,
     "market": "maxiconsumo",
     "category": "fiambres",
-    "image": "images/maxiconsumo/fiambre_para_emparedados_la_casona1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26074_17704362516986b69be3afc6.71247756.jpg",
-    "scraped_at": "2026-12-21"
+    "image": "images/maxiconsumo/bondiola_lario_feteada_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24165.jpg",
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "FIAMBRE DE CERDO MAROLIO PATA 1 KG",
-    "price": 9299.89,
+    "name": "PANCETA LARIO AHUMADA 150 GR",
+    "price": 6599.9,
     "market": "maxiconsumo",
     "category": "fiambres",
-    "image": "images/maxiconsumo/fiambre_de_cerdo_marolio_pata_1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23609.jpg",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "MORTADELA LA CASONA BOCHA CHICA 1 KG",
-    "price": 9949.89,
-    "market": "maxiconsumo",
-    "category": "fiambres",
-    "image": "images/maxiconsumo/mortadela_la_casona_bocha_chica_1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26068_17704362516986b69bcfe468.85223306.jpg",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "PANCETA MAROLIO AHUMADA TIERNIZADA X 1 KG",
-    "price": 10949.9,
-    "market": "maxiconsumo",
-    "category": "fiambres",
-    "image": "images/maxiconsumo/panceta_marolio_ahumada_tiernizada_x_1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18054.jpg",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "JAMON COCIDO SADIA 1 KG",
-    "price": 12599.9,
-    "market": "maxiconsumo",
-    "category": "fiambres",
-    "image": "images/maxiconsumo/jamon_cocido_sadia_1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17241_1765424450693a3d422cbf42.68151007.jpg",
-    "scraped_at": "2026-12-21"
+    "image": "images/maxiconsumo/panceta_lario_ahumada_150_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24167.jpg",
+    "scraped_at": "2026-12-25"
   }
 ]

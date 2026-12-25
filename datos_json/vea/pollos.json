@@ -6,7 +6,7 @@
     "category": "carnes",
     "image": "images/vea/pollo_fresco_con_menudos.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/676545-230-138?v=637727602033300000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Pollo Congelado Con Menudos",
@@ -15,7 +15,7 @@
     "category": "carnes",
     "image": "images/vea/pollo_congelado_con_menudos.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/676549-230-138?v=637727602125130000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Cuarto Trasero De Pollo Granel Congelado",
@@ -24,7 +24,7 @@
     "category": "carnes",
     "image": "images/vea/cuarto_trasero_de_pollo_granel_congelado.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/672961-230-138?v=637708917887070000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Pollo Parrillero",
@@ -33,25 +33,25 @@
     "category": "carnes",
     "image": "images/vea/pollo_parrillero.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/827564-230-138?v=638560498310330000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Muslo De Pollo",
-    "price": 5990.0,
+    "price": 6990.0,
     "market": "lumina",
     "category": "carnes",
     "image": "images/vea/muslo_de_pollo.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/674423-230-138?v=637715722129630000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Pata De Pollo",
-    "price": 5990.0,
+    "price": 6990.0,
     "market": "lumina",
     "category": "carnes",
     "image": "images/vea/pata_de_pollo.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/674427-230-138?v=637715722154670000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Suprema De Pollo Granel Fresca",
@@ -60,7 +60,16 @@
     "category": "carnes",
     "image": "images/vea/suprema_de_pollo_granel_fresca.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/825742-230-138?v=638539675411130000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "Suprema De Pollo Congelada Cn Gnel.",
+    "price": 9890.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/suprema_de_pollo_congelada_cn_gnel.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/676770-230-138?v=637728575987700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Pavita Sadia X Kg",
@@ -69,6 +78,6 @@
     "category": "carnes",
     "image": "images/vea/pavita_sadia_x_kg.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/800085-230-138?v=638351627507400000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

@@ -6,7 +6,7 @@
     "category": "snacks",
     "image": "images/carrefour/galletitas_snacks_saladix_sabor_pizza_100_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/319020-170-170?v=639130007630500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Mani pelado salado Carrefour Classic 115 g.",
@@ -15,7 +15,7 @@
     "category": "snacks",
     "image": "images/carrefour/mani_pelado_salado_carrefour_classic_115_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386928-170-170?v=638872527849500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Palitos salados Krachitos 110 g.",
@@ -24,7 +24,7 @@
     "category": "snacks",
     "image": "images/carrefour/palitos_salados_krachitos_110_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/904447-170-170?v=639199030853970000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Galletitas crackers Kesitas 125 g.",
@@ -33,7 +33,7 @@
     "category": "snacks",
     "image": "images/carrefour/galletitas_crackers_kesitas_125_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/318979-170-170?v=638181155097700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Galletitas crackers Rex original 125 g.",
@@ -42,16 +42,16 @@
     "category": "snacks",
     "image": "images/carrefour/galletitas_crackers_rex_original_125_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/318909-170-170?v=638920143656270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
-    "name": "Palitos salados Carrefour Classic 115 g.",
-    "price": 1701.0,
+    "name": "Aritos de arroz Dos Hermanos crema y cebolla 80 g.",
+    "price": 1900.0,
     "market": "zenith",
     "category": "snacks",
-    "image": "images/carrefour/palitos_salados_carrefour_classic_115_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386967-170-170?v=638872527703600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "image": "images/carrefour/aritos_de_arroz_dos_hermanos_crema_y_cebolla_80_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/905417-170-170?v=639201732652170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Palitos de maíz sabor queso Carrefour Classic 145 g.",
@@ -60,7 +60,7 @@
     "category": "snacks",
     "image": "images/carrefour/palitos_de_maiz_sabor_queso_carrefour_classic_145_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386599-170-170?v=638872527552570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Mani frito salado Maní King dp 350 g.",
@@ -69,7 +69,7 @@
     "category": "snacks",
     "image": "images/carrefour/mani_frito_salado_mani_king_dp_350_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/904494-170-170?v=639199096180930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Papas fritas Carrefour Classic corte americano 150 g.",
@@ -78,7 +78,7 @@
     "category": "snacks",
     "image": "images/carrefour/papas_fritas_carrefour_classic_corte_americano_150_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887423-170-170?v=639235206065800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "Nachos Macritas restaurant style 250 g.",
@@ -87,6 +87,6 @@
     "category": "snacks",
     "image": "images/carrefour/nachos_macritas_restaurant_style_250_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/904456-170-170?v=639199032960300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   }
 ]

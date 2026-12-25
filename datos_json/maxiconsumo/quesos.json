@@ -6,7 +6,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_ilolay_crem_clasico_290_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23666.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO MILKAUT UNTABLE AZUL 190 GR",
@@ -15,7 +15,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_milkaut_untable_azul_190_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25537_1754971252689abc745ad856.92705668.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO MILKAUT UNTABLE JAMON 190 GR",
@@ -24,7 +24,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_milkaut_untable_jamon_190_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25536_1754971252689abc744e2e20.65019945.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO MILKAUT CREMATTO CLASICO 285 GR",
@@ -33,7 +33,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_milkaut_crematto_clasico_285_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25194.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO ADLER DAMBO 144 GR",
@@ -42,7 +42,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_adler_dambo_144_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23953.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO ADLER CHEDDAR 144 GR",
@@ -51,25 +51,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_adler_cheddar_144_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23954.jpg",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "QUESO LA PAULINA CIBOULETTE 250 GR",
-    "price": 3599.9,
-    "market": "maxiconsumo",
-    "category": "fiambres",
-    "image": "images/maxiconsumo/queso_la_paulina_ciboulette_250_gr.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25426_17630922386916a70e668434.30383854.jpg",
-    "scraped_at": "2026-12-21"
-  },
-  {
-    "name": "QUESO LA PAULINA DOBLE CREMA 280 GR",
-    "price": 3899.89,
-    "market": "maxiconsumo",
-    "category": "fiambres",
-    "image": "images/maxiconsumo/queso_la_paulina_doble_crema_280_gr.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25425.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO LA PAULINA DAMBO FETAS 180 gr",
@@ -78,7 +60,7 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_la_paulina_dambo_fetas_180_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25625_17630922416916a711821ba7.31936580.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
   },
   {
     "name": "QUESO SANTA ROSA AZUL PORCION 140 gr",
@@ -87,6 +69,24 @@
     "category": "fiambres",
     "image": "images/maxiconsumo/queso_santa_rosa_azul_porcion_140_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25196.jpg",
-    "scraped_at": "2026-12-21"
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "QUESO LA PAULINA DAMBO FETEADO 500 GR",
+    "price": 12399.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_la_paulina_dambo_feteado_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19822_17865060106a7beb1a1c8a76.78058851.jpg",
+    "scraped_at": "2026-12-25"
+  },
+  {
+    "name": "QUESO MILKAUT CHEDDAR FET 2,370 kg",
+    "price": 56999.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_milkaut_cheddar_fet_2_370_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25612.jpg",
+    "scraped_at": "2026-12-25"
   }
 ]
