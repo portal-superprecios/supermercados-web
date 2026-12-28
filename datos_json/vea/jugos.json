@@ -18,21 +18,21 @@
     "scraped_at": "2026-12-28"
   },
   {
-    "name": "Jugo En Polvo Arcor Naranja Mango 15gr",
-    "price": 210.0,
-    "market": "lumina",
-    "category": "jugos",
-    "image": "images/vea/jugo_en_polvo_arcor_naranja_mango_15gr.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/835186-230-138?v=638622057759570000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
     "name": "Jugo En Polvo Arcor Anana X 15 Gr",
     "price": 225.0,
     "market": "lumina",
     "category": "jugos",
     "image": "images/vea/jugo_en_polvo_arcor_anana_x_15_gr.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/835189-230-138?v=638622057771530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Jugo en Polvo Sabor Manzana 7 Grs Bc",
+    "price": 225.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_sabor_manzana_7_grs_bc.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/665691-230-138?v=637670794015230000&width=230&height=138&aspect=true",
     "scraped_at": "2026-12-28"
   },
   {

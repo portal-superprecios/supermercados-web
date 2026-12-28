@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Palitos de Maíz con Queso Nikitos x 100 g.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_de_maiz_con_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13193.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Maní Tostado sin Sal Maní King x 100 g.",
+    "price": 1250.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_sin_sal_mani_king_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24794.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Maní Frito Salado Maní King x 100 g.",
+    "price": 1250.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_frito_salado_mani_king_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24793.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Snacks Pizzitos sabor Jamón y Queso Nikitos x 100 g.",
+    "price": 1300.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/snacks_pizzitos_sabor_jamon_y_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15605.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Maní Tostado Salado sin Piel La Anónima x 105 g.",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_salado_sin_piel_la_anonima_x_105_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27435.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Maní Frito Pelado Salado Krachitos x 65 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_frito_pelado_salado_krachitos_x_65_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3710.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Palitos Salados Krach-Itos x 70 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_salados_krach_itos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22802.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Maní Tostado Salado Croppers x 105 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_salado_croppers_x_105_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27665.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Papas Fritas Clásicas Nikitos x 70 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_clasicas_nikitos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13191.jpg",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Bastoncitos Extra Queso Krach-Itos x 60 g.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/bastoncitos_extra_queso_krach_itos_x_60_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000021000/21881.jpg",
+    "scraped_at": "2026-12-28"
+  }
+]

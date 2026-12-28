@@ -1305,6 +1305,15 @@
     "scraped_at": "2026-12-28"
   },
   {
+    "name": "Barra Proteica Integra De Pasta De Maní Y Arándanos 43 G",
+    "price": 2509.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/barra_proteica_integra_de_pasta_de_mani_y_arandanos_43_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342374-230-230?v=638697043020230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-28"
+  },
+  {
     "name": "Copos De Cereal Granix 400 Gr",
     "price": 3299.0,
     "market": "terra",
@@ -1338,15 +1347,6 @@
     "category": "cereales",
     "image": "images/changomas/granola_kos_energetica_400g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/389134-230-230?v=639198986512800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Granola Crocante Granix Coco Y Miel 350 G",
-    "price": 4599.0,
-    "market": "terra",
-    "category": "cereales",
-    "image": "images/changomas/granola_crocante_granix_coco_y_miel_350_g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/346269-230-230?v=638737777459370000&width=230&height=230&aspect=true",
     "scraped_at": "2026-12-28"
   },
   {
@@ -1818,15 +1818,6 @@
     "scraped_at": "2026-12-28"
   },
   {
-    "name": "Velas Check 4 U 15 X 95 Mm",
-    "price": 809.0,
-    "market": "terra",
-    "category": "limpieza",
-    "image": "images/changomas/velas_check_4_u_15_x_95_mm.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353906-230-230?v=638826674988200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
     "name": "Esponja Task Multiuso",
     "price": 879.0,
     "market": "terra",
@@ -1887,6 +1878,15 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_de_acero_inoxidable_mortimer_1_un.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/252958-230-230?v=637935177826530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Esponja Mortimer Cuadriculada 1un",
+    "price": 1329.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_mortimer_cuadriculada_1un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/271010-230-230?v=638102901751370000&width=230&height=230&aspect=true",
     "scraped_at": "2026-12-28"
   },
   {
