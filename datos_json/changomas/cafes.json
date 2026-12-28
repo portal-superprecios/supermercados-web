@@ -1,92 +1,92 @@
 [
   {
     "name": "Capuccino Instantaneo La Virginia Doypack X 125g",
-    "price": 2924.25,
+    "price": 3899.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/capuccino_instantaneo_la_virginia_doypack_x_125g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/364348-230-230?v=638965862314800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café La Morenita En Saquitos Intenso 20saq",
-    "price": 4679.25,
+    "price": 6239.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_la_morenita_en_saquitos_intenso_20saq.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207193-230-230?v=638965860613530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café La Virginia En Saquitos 20saq",
-    "price": 4821.75,
+    "price": 6429.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_la_virginia_en_saquitos_20saq.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218246-230-230?v=637854286787100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café Cabrales En Saquitos 18saq",
-    "price": 4859.25,
+    "price": 6479.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_cabrales_en_saquitos_18saq.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207118-230-230?v=637850837701730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café Molido La Morenita Intenso 250gr",
-    "price": 5301.75,
+    "price": 7069.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_morenita_intenso_250gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218240-230-230?v=638965824955570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
-  },
-  {
-    "name": "Café Molido La Planta De Café Torrado 250 Gr",
-    "price": 6059.25,
-    "market": "terra",
-    "category": "cafes",
-    "image": "images/changomas/cafe_molido_la_planta_de_cafe_torrado_250_gr.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/245059-230-230?v=637874050201970000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Cafe Instantaneo Clasico Doy Pack La Virginia 170 Gr",
-    "price": 6389.25,
+    "price": 8519.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_instantaneo_clasico_doy_pack_la_virginia_170_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207115-230-230?v=638965860526300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café Molido La Morenita Tostado 250 G",
-    "price": 6884.25,
+    "price": 9179.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_morenita_tostado_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353692-230-230?v=638826560135230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café Molido La Virginia Tostado 250 G",
-    "price": 7086.75,
+    "price": 9449.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_virginia_tostado_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353686-230-230?v=638826562229670000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
   },
   {
     "name": "Café Instantáneo Nescafé® Nestlé Tradición 100 G",
-    "price": 7274.25,
+    "price": 9699.0,
     "market": "terra",
     "category": "cafes",
     "image": "images/changomas/cafe_instantaneo_nescafe_nestle_tradicion_100_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/331420-230-230?v=639136009930170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-25"
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "name": "Café Instantáneo La Virginia Tostado 150 G",
+    "price": 11899.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_instantaneo_la_virginia_tostado_150_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353677-230-230?v=638826559764000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-28"
   }
 ]
