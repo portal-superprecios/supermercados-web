@@ -6,7 +6,34 @@
     "category": "limpieza",
     "image": "images/vea/lavandina_ayudin_clasica_1_l.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/678918-230-138?v=637739051222130000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Rollo Cocina Doble Hoja 50 X 3 Un Home Care",
+    "price": 1683.5,
+    "market": "lumina",
+    "category": "limpieza",
+    "image": "images/vea/rollo_cocina_doble_hoja_50_x_3_un_home_care.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/937438-230-138?v=639289659454570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Papel Higienico Simple Hoja 4x30 M Family Care",
+    "price": 1717.5,
+    "market": "lumina",
+    "category": "limpieza",
+    "image": "images/vea/papel_higienico_simple_hoja_4x30_m_family_care.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/825289-230-138?v=638530365676170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Rollo Cocina Doble Hoja 200 Paños X 1 Un Home Care.",
+    "price": 1813.5,
+    "market": "lumina",
+    "category": "limpieza",
+    "image": "images/vea/rollo_cocina_doble_hoja_200_panos_x_1_un_home_care.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/937437-230-138?v=639289659235500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "Rollo De Cocina Elegante 3 U",
@@ -15,25 +42,7 @@
     "category": "limpieza",
     "image": "images/vea/rollo_de_cocina_elegante_3_u.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/809026-230-138?v=638430898874900000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Rollo Cocina Doble Hoja 50 X 3 Un Home Care",
-    "price": 2190.0,
-    "market": "lumina",
-    "category": "limpieza",
-    "image": "images/vea/rollo_cocina_doble_hoja_50_x_3_un_home_care.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/937438-230-138?v=639289659454570000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Papel Higienico Simple Hoja 4x30 M Family Care",
-    "price": 2290.0,
-    "market": "lumina",
-    "category": "limpieza",
-    "image": "images/vea/papel_higienico_simple_hoja_4x30_m_family_care.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/825289-230-138?v=638530365676170000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "Papel de Cocina Doble Hoja 200 Paños x 1 Un Sussex",
@@ -42,16 +51,7 @@
     "category": "limpieza",
     "image": "images/vea/papel_de_cocina_doble_hoja_200_panos_x_1_un_sussex.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/863782-230-138?v=638803497919000000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Rollo Cocina Doble Hoja 200 Paños X 1 Un Home Care.",
-    "price": 2790.0,
-    "market": "lumina",
-    "category": "limpieza",
-    "image": "images/vea/rollo_cocina_doble_hoja_200_panos_x_1_un_home_care.webp",
-    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/937437-230-138?v=639289659235500000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "Rollo Cocina Elegante Doble Hoja Gigante 1x200 Paños",
@@ -60,33 +60,33 @@
     "category": "limpieza",
     "image": "images/vea/rollo_cocina_elegante_doble_hoja_gigante_1x200_panos.webp",
     "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/809037-230-138?v=638430898914000000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
-    "name": "Detergente para Lavavajillas Active Gel Limón 400 Ml Cif",
-    "price": 3048.5,
+    "name": "Detergente para Lavavajillas Limón 500 Ml Cif",
+    "price": 2990.0,
     "market": "lumina",
     "category": "limpieza",
-    "image": "images/vea/detergente_para_lavavajillas_active_gel_limon_400_ml_cif.webp",
-    "image_url": "https://jumboargentina.vtexassets.com/arquivos/ids/901297-230-138?v=639086767816570000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "image": "images/vea/detergente_para_lavavajillas_limon_500_ml_cif.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/935224-230-138?v=639282813549000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-31"
   },
   {
-    "name": "Detergente para Lavavajillas Active Gel Original 400 Ml Cif",
-    "price": 3048.5,
+    "name": "Lavandina Líquida 2 Lts Ayudín",
+    "price": 3190.0,
     "market": "lumina",
     "category": "limpieza",
-    "image": "images/vea/detergente_para_lavavajillas_active_gel_original_400_ml_cif.webp",
-    "image_url": "https://jumboargentina.vtexassets.com/arquivos/ids/935207-230-138?v=639282812576700000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "image": "images/vea/lavandina_liquida_2_lts_ayudin.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/833134-230-138?v=638610934443000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-31"
   },
   {
-    "name": "Detergente Active Gel Original 500 Ml Cif",
-    "price": 3290.0,
+    "name": "Bolsa Rollo Asurin Baño 30u",
+    "price": 3690.0,
     "market": "lumina",
     "category": "limpieza",
-    "image": "images/vea/detergente_active_gel_original_500_ml_cif.webp",
-    "image_url": "https://jumboargentina.vtexassets.com/arquivos/ids/935199-230-138?v=639282812035030000&width=230&height=138&aspect=true",
-    "scraped_at": "2026-12-28"
+    "image": "images/vea/bolsa_rollo_asurin_bano_30u.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/870380-230-138?v=638847578942500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-31"
   }
 ]

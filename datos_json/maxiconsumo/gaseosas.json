@@ -1,12 +1,21 @@
 [
   {
-    "name": "GASEOSA COCA COLA 600 CC",
-    "price": 1599.9,
+    "name": "AGUA SMARTWATER 591 CC",
+    "price": 999.9,
     "market": "maxiconsumo",
     "category": "gaseosas",
-    "image": "images/maxiconsumo/gaseosa_coca_cola_600_cc.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/8/7830_17827908156a433a9f590723.27966582.jpg",
-    "scraped_at": "2026-12-28"
+    "image": "images/maxiconsumo/agua_smartwater_591_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27549_17465040626819897e955324.58598340.jpg",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "GASEOSA FRESHY COLA 2.25 LT",
+    "price": 1249.91,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_freshy_cola_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/9/7981_177376475069b9808e287653.57162544.jpg",
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA FANTA NARANJA 600 CC",
@@ -15,7 +24,7 @@
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_fanta_naranja_600_cc.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20314_1754971240689abc68ddac16.47749367.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA FANTA NARANJA ZERO 354 CC",
@@ -24,7 +33,7 @@
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_fanta_naranja_zero_354_cc.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/3/3393_17824449116a3df36fc70e09.80981119.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA COCA COLA ZERO 354 CC",
@@ -33,7 +42,7 @@
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_coca_cola_zero_354_cc.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25287_174650406568198981434ba4.49287078.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA SPRITE LATA 354 CC",
@@ -42,51 +51,42 @@
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_sprite_lata_354_cc.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/3/3390_17465040766819898c0c82d6.29878370.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA CUNNINGTON CLASICA COLA 2.25 LT",
-    "price": 1999.9,
+    "price": 1849.9,
     "market": "maxiconsumo",
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_cunnington_clasica_cola_2_25_lt.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17513_1745380540680864bc5dbfe2.63604045.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA CUNNINGTON CLASICA LIMA LIMON 2.25 LT",
-    "price": 1999.9,
+    "price": 1849.9,
     "market": "maxiconsumo",
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_cunnington_clasica_lima_limon_2_25_lt.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17514_1745380540680864bc68b6b3.58495851.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA CUNNINGTON CLASICA TONICA 2.25 LT",
-    "price": 1999.9,
+    "price": 1849.9,
     "market": "maxiconsumo",
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_cunnington_clasica_tonica_2_25_lt.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17516_1745380540680864bc7be558.32651726.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "GASEOSA CUNNINGTON CLASICA NARANJA 2.25 LT",
-    "price": 1999.9,
+    "price": 1849.9,
     "market": "maxiconsumo",
     "category": "gaseosas",
     "image": "images/maxiconsumo/gaseosa_cunnington_clasica_naranja_2_25_lt.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17517_1745380540680864bc8731d7.04122750.jpg",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "GASEOSA PASO DE LOS TOROS TONICA 1,5 LT",
-    "price": 2799.89,
-    "market": "maxiconsumo",
-    "category": "gaseosas",
-    "image": "images/maxiconsumo/gaseosa_paso_de_los_toros_tonica_1_5_lt.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23534_176300552269155452ba8211.90242995.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   }
 ]

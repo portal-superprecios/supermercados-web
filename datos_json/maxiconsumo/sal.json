@@ -6,7 +6,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_el_dique_fina_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14640.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL DOS ESTRELLAS FINA 500 gr",
@@ -15,7 +15,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_dos_estrellas_fina_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25663_1732076457673d63a9bbb5f6.45601778.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL MAROLIO FINA PAQUETE 500 GR",
@@ -24,7 +24,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_marolio_fina_paquete_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14650_174244294367db91bf5b58c4.30276333.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL COLOSAL GRUESA DOYPACK 500 GR",
@@ -33,16 +33,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_colosal_gruesa_doypack_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26597_1738295459679c48a3c49f98.12763793.jpg",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "SAL DOS ESTRELLAS GRUESA 1 kg",
-    "price": 799.9,
-    "market": "maxiconsumo",
-    "category": "sal",
-    "image": "images/maxiconsumo/sal_dos_estrellas_gruesa_1_kg.webp",
-    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25664.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL COLOSAL ENTREFINA DOYPACK 500 GR",
@@ -51,7 +42,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_colosal_entrefina_doypack_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26598_1738295459679c48a3d35752.33176097.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL COLOSAL FINA DOYPACK 250 GR",
@@ -60,7 +51,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_colosal_fina_doypack_250_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26596_1728964560670de7d0340d92.04837452.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL EL DIQUE GRUESA 1 KG",
@@ -69,7 +60,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_el_dique_gruesa_1_kg.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14642.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL DOS ANCLAS GRUESA ESTUCHE 500 GR",
@@ -78,7 +69,7 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_dos_anclas_gruesa_estuche_500_gr.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/1789.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "SAL EL DIQUE ENTREFINA 1 KG",
@@ -87,6 +78,15 @@
     "category": "sal",
     "image": "images/maxiconsumo/sal_el_dique_entrefina_1_kg.webp",
     "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14641.jpg",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "SAL CELUSAL ENTREFINA P 500 gr",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_celusal_entrefina_p_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25658.jpg",
+    "scraped_at": "2026-12-31"
   }
 ]

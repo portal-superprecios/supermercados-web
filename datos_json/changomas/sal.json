@@ -6,7 +6,16 @@
     "category": "sal",
     "image": "images/changomas/sal_fina_aliada_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307163-230-230?v=638884410575000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Sal Gruesa Aliada 1 Kg",
+    "price": 1219.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_gruesa_aliada_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/275199-230-230?v=638884410723530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "Sal Check Fina 500 G",
@@ -15,78 +24,69 @@
     "category": "sal",
     "image": "images/changomas/sal_check_fina_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315876-230-230?v=638888989507530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Sal Entrefina Parrillera Dos Anclas 500 Gr",
-    "price": 1489.0,
-    "market": "terra",
-    "category": "sal",
-    "image": "images/changomas/sal_entrefina_parrillera_dos_anclas_500_gr.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381069-230-230?v=639096247000570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Sal Gruesa Dos Anclas 500g",
-    "price": 1489.0,
-    "market": "terra",
-    "category": "sal",
-    "image": "images/changomas/sal_gruesa_dos_anclas_500g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/390934-230-230?v=639226544021230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Sal Gruesa Dos Anclas 500 Gr",
-    "price": 1529.0,
-    "market": "terra",
-    "category": "sal",
-    "image": "images/changomas/sal_gruesa_dos_anclas_500_gr.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381071-230-230?v=639096247100800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Sal Fina Dos Anclas Repuesto 500g",
-    "price": 1569.0,
-    "market": "terra",
-    "category": "sal",
-    "image": "images/changomas/sal_fina_dos_anclas_repuesto_500g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/380633-230-230?v=639092887221270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
-  },
-  {
-    "name": "Pimienta Negra Alicante Molida Sin Tacc 25gr",
-    "price": 1609.0,
-    "market": "terra",
-    "category": "sal",
-    "image": "images/changomas/pimienta_negra_alicante_molida_sin_tacc_25gr.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207142-230-230?v=637850837778130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "Sal Gruesa Paquete Celusal 500 Gr",
-    "price": 1699.0,
+    "price": 1274.25,
     "market": "terra",
     "category": "sal",
     "image": "images/changomas/sal_gruesa_paquete_celusal_500_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/184708-230-230?v=637841630992630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
     "name": "Sal Entrefina Celusal Para Parrilla Paquete 500gr",
-    "price": 1699.0,
+    "price": 1274.25,
     "market": "terra",
     "category": "sal",
     "image": "images/changomas/sal_entrefina_celusal_para_parrilla_paquete_500gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/206455-230-230?v=637850833965270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
+    "scraped_at": "2026-12-31"
   },
   {
-    "name": "Sal Gruesa Aliada 1 Kg",
-    "price": 1739.0,
+    "name": "Pimienta Negra Molida Dos Anclas 25 Gr",
+    "price": 1341.75,
     "market": "terra",
     "category": "sal",
-    "image": "images/changomas/sal_gruesa_aliada_1_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/275199-230-230?v=638884410723530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-28"
+    "image": "images/changomas/pimienta_negra_molida_dos_anclas_25_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381080-230-230?v=639096252199570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Sal Fina Celusal Paquete 500 Gr",
+    "price": 1349.25,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_fina_celusal_paquete_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163166-230-230?v=637835133837530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Pimienta Negra La Campagnola Molida 23 G",
+    "price": 1484.25,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/pimienta_negra_la_campagnola_molida_23_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/238513-230-230?v=637862173044800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Sal Fina Celusal Estuche 500 Gr",
+    "price": 1529.25,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_fina_celusal_estuche_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/282454-230-230?v=638191785764830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "name": "Sal Entrefina Parrillera Dos Anclas 500 Gr",
+    "price": 1579.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_entrefina_parrillera_dos_anclas_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381069-230-230?v=639096247000570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-31"
   }
 ]
