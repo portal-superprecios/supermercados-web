@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Gaseosa Coca-Cola Zero 237 Ml",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_coca_cola_zero_237_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37549.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Pepsi Black Lata 354cc x1",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_pepsi_black_lata_354cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000020/28.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa 7 Up Sin Azucar Lata 354cc x1",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_7_up_sin_azucar_lata_354cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3747.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Cola s/Azúcar Lata Coca Cola x 354 cc.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_cola_s_azucar_lata_coca_cola_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7503.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Lima Limón s/Azúcar Lata Sprite x 354 cc.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_lima_limon_s_azucar_lata_sprite_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7182.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Lima Limón sin Azúcar Sprite Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_lima_limon_sin_azucar_sprite_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3742.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Cola Diet Coca-Cola Zero Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_cola_diet_coca_cola_zero_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2613.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Fanta Zero Naranja 500 Ml",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_fanta_zero_naranja_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2828.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Schweppes Pomelo Zero Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_schweppes_pomelo_zero_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5441.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa sin Azúcar Coca-Cola Pet x 1 Lt.",
+    "price": 3600.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_sin_azucar_coca_cola_pet_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6138.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

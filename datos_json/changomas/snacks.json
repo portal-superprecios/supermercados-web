@@ -6,7 +6,7 @@
     "category": "snacks",
     "image": "images/changomas/mani_salado_mani_king_sin_piel_100_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/326506-230-230?v=638737776338500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aritos De Arroz Sabor Crema Y Cebolla Dos Hermanos 80 Gr",
@@ -15,7 +15,7 @@
     "category": "snacks",
     "image": "images/changomas/aritos_de_arroz_sabor_crema_y_cebolla_dos_hermanos_80_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/232637-230-230?v=637859706375570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletita Pizza Saladix 100 Gr",
@@ -24,7 +24,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_pizza_saladix_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224780-230-230?v=637855393136900000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletita Jamon Saladix 100 Gr",
@@ -33,16 +33,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_jamon_saladix_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224759-230-230?v=637855393061300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Galletitas Rex 125g",
-    "price": 2699.0,
-    "market": "terra",
-    "category": "snacks",
-    "image": "images/changomas/galletitas_rex_125g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/240883-230-230?v=639219738052900000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Maní Salado Maní King Sin Piel 350 G",
@@ -51,7 +42,7 @@
     "category": "snacks",
     "image": "images/changomas/mani_salado_mani_king_sin_piel_350_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311819-230-230?v=638402493856030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletita Club Social Original 144g",
@@ -60,7 +51,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_club_social_original_144g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316415-230-230?v=638441589895030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas Snacks Kesitas Queso 250 G",
@@ -69,7 +60,7 @@
     "category": "snacks",
     "image": "images/changomas/galletitas_snacks_kesitas_queso_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325520-230-230?v=638530365666630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas Snacks Rex Sabor Original 225 G",
@@ -78,15 +69,24 @@
     "category": "snacks",
     "image": "images/changomas/galletitas_snacks_rex_sabor_original_225_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325521-230-230?v=638530365669300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Palitos Pehuamar Queso 165g",
-    "price": 3799.0,
+    "name": "Papas Fritas Tubo Aliada Sabor Original 140 G",
+    "price": 3999.0,
     "market": "terra",
     "category": "snacks",
-    "image": "images/changomas/palitos_pehuamar_queso_165g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290288-230-230?v=638247729894230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/papas_fritas_tubo_aliada_sabor_original_140_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373173-230-230?v=639021066149230000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Papas Fritas Tubo Aliada Sabor Crema Y Cebolla 140 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/papas_fritas_tubo_aliada_sabor_crema_y_cebolla_140_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/386406-230-230?v=639155712223700000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   }
 ]

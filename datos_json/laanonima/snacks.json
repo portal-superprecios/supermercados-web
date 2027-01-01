@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Palitos de Maíz con Queso Nikitos x 100 g.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_de_maiz_con_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13193.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Snacks Pizzitos sabor Jamón y Queso Nikitos x 100 g.",
+    "price": 1300.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/snacks_pizzitos_sabor_jamon_y_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15605.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Maní Frito Pelado Salado Krachitos x 65 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_frito_pelado_salado_krachitos_x_65_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3710.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Palitos Salados Krach-Itos x 70 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_salados_krach_itos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22802.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Papas Fritas Clásicas Nikitos x 70 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_clasicas_nikitos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13191.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Mani Pelado Salado Krachitos x 90 g.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_pelado_salado_krachitos_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40350.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Papas Fritas Corte Americano X-Treme Hot Krachitos x 55 g.",
+    "price": 2000.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_corte_americano_x_treme_hot_krachitos_x_55_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29561.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Galletitas Saladas sabor Original Rex x 75 g.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/galletitas_saladas_sabor_original_rex_x_75_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2622.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Maní Crocante Jamón Serrano Croppers x 85 g.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_crocante_jamon_serrano_croppers_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29034.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Maní Crocante Tomate y Oliva Croppers x 85 g.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_crocante_tomate_y_oliva_croppers_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29035.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

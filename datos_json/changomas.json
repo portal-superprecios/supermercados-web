@@ -6,7 +6,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_mezcla_siglo_de_oro_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/246440-230-230?v=637884526065900000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite De Girasol Legítimo 900 Ml",
@@ -15,7 +15,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_de_girasol_legitimo_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/257423-230-230?v=637975678495370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite Mezcla Cocinero 900 Ml",
@@ -24,7 +24,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_mezcla_cocinero_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/383814-230-230?v=639125697762770000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite De Girasol Natural 900 Ml",
@@ -33,7 +33,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_de_girasol_natural_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163521-230-230?v=637835134300600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Rocío Vegetal Check A Base De Aceite De Girasol 120 G",
@@ -42,7 +42,7 @@
     "category": "aceite",
     "image": "images/changomas/rocio_vegetal_check_a_base_de_aceite_de_girasol_120_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316717-230-230?v=638448285726400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite De Girasol Cocinero 900 Ml",
@@ -51,7 +51,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_de_girasol_cocinero_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/230977-230-230?v=639088363881930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite De Girasol Cañuelas 900 Ml",
@@ -60,7 +60,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_de_girasol_canuelas_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/164672-230-230?v=637835136050230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite En Aerosol Natura Con Aceite De Girasol 120 Ml",
@@ -69,7 +69,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_en_aerosol_natura_con_aceite_de_girasol_120_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163516-230-230?v=637835134295600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite Mezcla Natura Girasol Y Oliva 900 Ml",
@@ -78,7 +78,7 @@
     "category": "aceite",
     "image": "images/changomas/aceite_mezcla_natura_girasol_y_oliva_900_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307862-230-230?v=638363830096570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite De Girasol Legítimo 1.5 L",
@@ -87,7 +87,16 @@
     "category": "aceite",
     "image": "images/changomas/aceite_de_girasol_legitimo_1_5_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307887-230-230?v=638363830170200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineralizada Cellier 2 Lts",
+    "price": 1499.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineralizada_cellier_2_lts.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/172778-230-230?v=637835147076200000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua Sin Gas Pureza Vital Nestle Pureza Vital 2.25cc",
@@ -96,7 +105,7 @@
     "category": "aguas",
     "image": "images/changomas/agua_sin_gas_pureza_vital_nestle_pureza_vital_2_25cc.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/177061-230-230?v=637835154217330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Soda Ivess 1.75l",
@@ -105,7 +114,34 @@
     "category": "aguas",
     "image": "images/changomas/soda_ivess_1_75l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388504-230-230?v=639191270565500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Saborizada H2oh! Still Sabor Manzana 2 L",
+    "price": 2176.85,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_saborizada_h2oh_still_sabor_manzana_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337522-230-230?v=638654716216630000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Saborizada H2oh! Still Sabor Pomelo 2 L",
+    "price": 2176.85,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_saborizada_h2oh_still_sabor_pomelo_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337526-230-230?v=638654717400370000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Saborizada H2oh! Still Sabor Limoneto 2 L",
+    "price": 2176.85,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_saborizada_h2oh_still_sabor_limoneto_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337524-230-230?v=638654716831330000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua Silva Bajo En Sodio 5 L",
@@ -114,25 +150,16 @@
     "category": "aguas",
     "image": "images/changomas/agua_silva_bajo_en_sodio_5_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/384639-230-230?v=639135888329230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Agua Saborizada Aquarius Pera 1.5l",
-    "price": 2719.15,
+    "name": "Agua Baja En Sodio Sin Gas Glaciar 2 Lt",
+    "price": 2751.75,
     "market": "terra",
     "category": "aguas",
-    "image": "images/changomas/agua_saborizada_aquarius_pera_1_5l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/266150-230-230?v=638056030206570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Agua Saborizada Aquarius Pomelo 1.5l",
-    "price": 2727.65,
-    "market": "terra",
-    "category": "aguas",
-    "image": "images/changomas/agua_saborizada_aquarius_pomelo_1_5l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289114-230-230?v=638237685977130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/agua_baja_en_sodio_sin_gas_glaciar_2_lt.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/155570-230-230?v=637835119744170000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua Mineral Sin Gas Villa Del Sur 2.25l",
@@ -141,7 +168,7 @@
     "category": "aguas",
     "image": "images/changomas/agua_mineral_sin_gas_villa_del_sur_2_25l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/393219-230-230?v=639257653454600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua Saborizada Aquarius Manzana 2.25l",
@@ -150,34 +177,7 @@
     "category": "aguas",
     "image": "images/changomas/agua_saborizada_aquarius_manzana_2_25l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287300-230-230?v=639033882762630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Agua Saborizada Aquarius Pomelo 2.25l",
-    "price": 3006.75,
-    "market": "terra",
-    "category": "aguas",
-    "image": "images/changomas/agua_saborizada_aquarius_pomelo_2_25l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287314-230-230?v=638229910147730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Agua Saborizada H2oh! Still Sabor Manzana 2 L",
-    "price": 3349.0,
-    "market": "terra",
-    "category": "aguas",
-    "image": "images/changomas/agua_saborizada_h2oh_still_sabor_manzana_2_l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337522-230-230?v=638654716216630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Agua Saborizada H2oh! Still Sabor Pomelo 2 L",
-    "price": 3349.0,
-    "market": "terra",
-    "category": "aguas",
-    "image": "images/changomas/agua_saborizada_h2oh_still_sabor_pomelo_2_l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337526-230-230?v=638654717400370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Largo Fino Lucchetti 500 G",
@@ -186,7 +186,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_largo_fino_lucchetti_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302291-230-230?v=638316093744370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Parboil Gallo Oro Selección 500 G",
@@ -195,7 +195,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_parboil_gallo_oro_seleccion_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313922-230-230?v=638416533797070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Gallo Integral 500 G",
@@ -204,16 +204,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_gallo_integral_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313926-230-230?v=638416533814470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Arroz Parboil Dos Hermanos Non Gmo 500gr",
-    "price": 1459.0,
-    "market": "terra",
-    "category": "arroz",
-    "image": "images/changomas/arroz_parboil_dos_hermanos_non_gmo_500gr.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/211401-230-230?v=637853214548070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Lucchetti Parboil 500 G",
@@ -222,7 +213,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_lucchetti_parboil_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304407-230-230?v=638337801742600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Blanco Largo Fino Molinos Ala 1 Kg",
@@ -231,7 +222,16 @@
     "category": "arroz",
     "image": "images/changomas/arroz_blanco_largo_fino_molinos_ala_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235317-230-230?v=637860986983070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Arroz Cañuelas Grano Largo 1 Kg",
+    "price": 1671.75,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_canuelas_grano_largo_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325037-230-230?v=638527017906300000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Check Largo Fino 1 Kg",
@@ -240,16 +240,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_check_largo_fino_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/324167-230-230?v=639293949832600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Arroz Largo Fino Dos Hermanos 1 Kg",
-    "price": 1784.15,
-    "market": "terra",
-    "category": "arroz",
-    "image": "images/changomas/arroz_largo_fino_dos_hermanos_1_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/225426-230-230?v=637855396563700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Gallo Doble Carolina 500 G",
@@ -258,7 +249,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_gallo_doble_carolina_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302053-230-230?v=638315121711500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Dos Hermanos Doble Carolina 500 G",
@@ -267,7 +258,16 @@
     "category": "arroz",
     "image": "images/changomas/arroz_dos_hermanos_doble_carolina_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/211400-230-230?v=637853214546170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Arroz Largo Fino Dos Hermanos 1 Kg",
+    "price": 2099.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_largo_fino_dos_hermanos_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/225426-230-230?v=637855396563700000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bondiola Congelada 2.5 Kg",
@@ -276,7 +276,7 @@
     "category": "carnes",
     "image": "images/changomas/bondiola_congelada_2_5_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354369-230-230?v=638836183300400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Carne Picada Swift Congelada 500g",
@@ -285,7 +285,7 @@
     "category": "carnes",
     "image": "images/changomas/carne_picada_swift_congelada_500g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/293360-230-230?v=638985564381800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Carre De Cerdo Congelado 1 Kg",
@@ -294,7 +294,7 @@
     "category": "carnes",
     "image": "images/changomas/carre_de_cerdo_congelado_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/360746-230-230?v=638926776637330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pechito De Cerdo Congelado 1,2kg",
@@ -303,34 +303,7 @@
     "category": "carnes",
     "image": "images/changomas/pechito_de_cerdo_congelado_1_2kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392152-230-230?v=639243799588100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Tapa De Asado De Novillito Envasado Al Vacío 1,2 Kg",
-    "price": 13999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/tapa_de_asado_de_novillito_envasado_al_vacio_1_2_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302323-230-230?v=638316309774830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Asado De Tira Congelado 1,2 Kg",
-    "price": 13999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/asado_de_tira_congelado_1_2_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/259576-230-230?v=638926776426700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Asado De Tira De Novillito 1 Kg",
-    "price": 13999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/asado_de_tira_de_novillito_1_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/317818-230-230?v=638453577764400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Picada Especial 800g",
@@ -339,16 +312,16 @@
     "category": "carnes",
     "image": "images/changomas/picada_especial_800g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392044-230-230?v=639237882940100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Carne Picada Magra 800g",
-    "price": 16399.0,
+    "name": "Asado De Tira Congelado 1,2 Kg",
+    "price": 16599.0,
     "market": "terra",
     "category": "carnes",
-    "image": "images/changomas/carne_picada_magra_800g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392042-230-230?v=639237882205100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/asado_de_tira_congelado_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/259576-230-230?v=638926776426700000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Tortuguita De Novillo Envasado Al Vacío 900 G",
@@ -357,7 +330,34 @@
     "category": "carnes",
     "image": "images/changomas/tortuguita_de_novillo_envasado_al_vacio_900_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/367313-230-230?v=638985720054000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Asado De Tira De Novillito 1 Kg",
+    "price": 17299.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/asado_de_tira_de_novillito_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/317818-230-230?v=638453577764400000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Paleta De Novillito Envasado Al Vacío 1.2 Kg",
+    "price": 17699.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/paleta_de_novillito_envasado_al_vacio_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/367775-230-230?v=638987316752900000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Tapa De Asado De Novillito Envasado Al Vacío 1,2 Kg",
+    "price": 18299.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/tapa_de_asado_de_novillito_envasado_al_vacio_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302323-230-230?v=638316309774830000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
@@ -366,7 +366,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_quilmes_bajocero_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373209-230-230?v=639021097284000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Schneider Remix Limón 473 Ml",
@@ -375,7 +375,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_schneider_remix_limon_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/398655-230-230?v=639306912640170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Michelob Ultra Bajas Calorías 473 Ml",
@@ -384,7 +384,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_michelob_ultra_bajas_calorias_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/308082-230-230?v=639009870207700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Quilmes Sin Alcohol 473 Ml",
@@ -393,7 +393,16 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_quilmes_sin_alcohol_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222431-230-230?v=639009943956470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Rubia Heineken Sin Alcohol 473 Cc",
+    "price": 2299.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_heineken_sin_alcohol_473_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353493-230-230?v=638823362864430000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Stella Artois Sin Alcohol 473 Ml",
@@ -402,16 +411,16 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_stella_artois_sin_alcohol_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322836-230-230?v=639009871060130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Cerveza Rubia Stella Artois Pura Malta 473ml",
-    "price": 2573.4,
+    "name": "Cerveza Rubia Andes Origen Ipa Lata 473ml",
+    "price": 2624.3,
     "market": "terra",
     "category": "cervezas",
-    "image": "images/changomas/cerveza_rubia_stella_artois_pura_malta_473ml.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/219798-230-230?v=639250687199670000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/cerveza_rubia_andes_origen_ipa_lata_473ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371724-230-230?v=639009768501930000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Schneider 710 Ml",
@@ -420,7 +429,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_schneider_710_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222309-230-230?v=638929356198030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Lata Stout Quilmes 473 Cc",
@@ -429,16 +438,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_lata_stout_quilmes_473_cc.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371726-230-230?v=639009768623330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Cerveza Clásica Quilmes 473ml",
-    "price": 2799.0,
-    "market": "terra",
-    "category": "cervezas",
-    "image": "images/changomas/cerveza_clasica_quilmes_473ml.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371835-230-230?v=639009944052830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Quilmes 1890 Retornable 1 L",
@@ -447,7 +447,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_quilmes_1890_retornable_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/343061-230-230?v=638702267185470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Mirinda Naranja 2.25l",
@@ -456,7 +456,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_mirinda_naranja_2_25l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235539-230-230?v=637860988576370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Mirinda Sabor Manzana 2.25 L",
@@ -465,7 +465,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_mirinda_sabor_manzana_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/299206-230-230?v=638301622085230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Crush Sin Azúcar Lima-Limón 2,25 L",
@@ -474,7 +474,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_crush_sin_azucar_lima_limon_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273235-230-230?v=638924436350070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Pepsi Black Sin Azúcar 2 L",
@@ -483,7 +483,16 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_pepsi_black_sin_azucar_2_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/336625-230-230?v=638647756185470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Lima Limón 7up Sin Azúcar 1.5 L",
+    "price": 2799.3,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_lima_limon_7up_sin_azucar_1_5_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/329238-230-230?v=638573889705600000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Coca Cola Original Menos Azúcares 1,25l",
@@ -492,7 +501,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_coca_cola_original_menos_azucares_1_25l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342363-230-230?v=638697040144930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Cunnington Cola Sin Azúcar 2.25 L",
@@ -501,7 +510,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_cunnington_cola_sin_azucar_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306437-230-230?v=638355837993770000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua Tónica Cunnington 2.25 L",
@@ -510,7 +519,7 @@
     "category": "gaseosas",
     "image": "images/changomas/agua_tonica_cunnington_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306438-230-230?v=638355837996400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Cunnington Cola Classic 2.25 L",
@@ -519,7 +528,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_cunnington_cola_classic_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/299191-230-230?v=638301622034530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa Cunnington Lima 2.25 L",
@@ -528,16 +537,7 @@
     "category": "gaseosas",
     "image": "images/changomas/gaseosa_cunnington_lima_2_25_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306439-230-230?v=638355837999430000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Gaseosa Coca Cola Zero 1.25 L",
-    "price": 3025.15,
-    "market": "terra",
-    "category": "gaseosas",
-    "image": "images/changomas/gaseosa_coca_cola_zero_1_25_l.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296114-230-230?v=638291901754330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallones De Carne Aliada 2 U 110 G",
@@ -546,7 +546,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/medallones_de_carne_aliada_2_u_110_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337842-230-230?v=638658345694070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallon De Carne Vacuna Express 110 G 2u",
@@ -555,7 +555,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/medallon_de_carne_vacuna_express_110_g_2u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/328665-230-230?v=638566113660570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesas De Carne Vacuna Check 110 G 2 U",
@@ -564,7 +564,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/hamburguesas_de_carne_vacuna_check_110_g_2_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307550-230-230?v=638938172325100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallón Green Life De Espinaca Y Pimiento 380 G 4u",
@@ -573,7 +573,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/medallon_green_life_de_espinaca_y_pimiento_380_g_4u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/339079-230-230?v=638665065634070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallón De Pollo Jamón Y Queso Paladini 170 Gr",
@@ -582,7 +582,16 @@
     "category": "hamburguesas",
     "image": "images/changomas/medallon_de_pollo_jamon_y_queso_paladini_170_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/201489-230-230?v=637844814848930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Medallones Swift De Carne 276g 4u",
+    "price": 4899.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_swift_de_carne_276g_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273541-230-230?v=638120938179000000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesas Paty 2u 160g",
@@ -591,16 +600,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/hamburguesas_paty_2u_160g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/399723-230-230?v=639318972717470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Medallones Swift De Carne 276g 4u",
-    "price": 6159.0,
-    "market": "terra",
-    "category": "hamburguesas",
-    "image": "images/changomas/medallones_swift_de_carne_276g_4u.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273541-230-230?v=638120938179000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallones De Carne Express 4u 276g",
@@ -609,7 +609,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/medallones_de_carne_express_4u_276g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313008-230-230?v=638410377803930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesa Swift Clásica 4 U 320 G",
@@ -618,7 +618,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/hamburguesa_swift_clasica_4_u_320_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/385368-230-230?v=639142692977800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesas Paty Clásico 4u 320g",
@@ -627,7 +627,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/hamburguesas_paty_clasico_4u_320g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/326844-230-230?v=639318972533930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina 000 Morixe X 1 Kg",
@@ -636,7 +636,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_000_morixe_x_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224837-230-230?v=637855393322070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina Check 000 1 Kg",
@@ -645,7 +645,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_check_000_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315875-230-230?v=638841300270070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Polenta Instantánea Molinos Ala 500 G",
@@ -654,7 +654,7 @@
     "category": "harinas",
     "image": "images/changomas/polenta_instantanea_molinos_ala_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/365615-230-230?v=638978772704370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina De Trigo Chacabuco 000 1 Kg",
@@ -663,7 +663,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_de_trigo_chacabuco_000_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316422-230-230?v=638648634527100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina De Trigo Caserita Tipo 000 1 Kg",
@@ -672,7 +672,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_de_trigo_caserita_tipo_000_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322371-230-230?v=638506389921230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina 0000 Check 1 Kg",
@@ -681,7 +681,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_0000_check_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/279655-230-230?v=638938926468100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina Leudante Check Para Repostería 1 Kg",
@@ -690,7 +690,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_leudante_check_para_reposteria_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304918-230-230?v=638342877773100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina 0000 Morixe X 1 Kg",
@@ -699,7 +699,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_0000_morixe_x_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224838-230-230?v=637855393326130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina De Trigo Favorita 000 1 Kg",
@@ -708,7 +708,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_de_trigo_favorita_000_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/321532-230-230?v=638500125672330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina 0000 Pureza Ultra Refinada 1 Kg",
@@ -717,7 +717,7 @@
     "category": "harinas",
     "image": "images/changomas/harina_0000_pureza_ultra_refinada_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337379-230-230?v=638654639648400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Manzana Roja 7g",
@@ -726,7 +726,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_manzana_roja_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218315-230-230?v=637854287006100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Mango Y Naranja 7g",
@@ -735,7 +735,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_mango_y_naranja_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218317-230-230?v=637854287013470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Naranja Dulce 7g",
@@ -744,7 +744,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_naranja_dulce_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218316-230-230?v=637854287010630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Naranja 7g",
@@ -753,7 +753,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_naranja_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/217813-230-230?v=637854086543670000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Pomelo Rosado 7g",
@@ -762,7 +762,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_pomelo_rosado_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218320-230-230?v=637854287023500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Mix Frutal 7g",
@@ -771,7 +771,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_mix_frutal_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218324-230-230?v=637854287036600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Pomelo Amarillo 7g",
@@ -780,7 +780,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_pomelo_amarillo_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218323-230-230?v=637854287033000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Frutilla Y Limón 7g",
@@ -789,7 +789,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_frutilla_y_limon_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218321-230-230?v=637854287026300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Bc Limonada 7g",
@@ -798,7 +798,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_bc_limonada_7g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218318-230-230?v=637854287017230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo En Polvo Tang Naranja Dulce 15 G",
@@ -807,7 +807,7 @@
     "category": "jugos",
     "image": "images/changomas/jugo_en_polvo_tang_naranja_dulce_15_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313507-230-230?v=638412970013970000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Entera La Serenisima Fort C 200 Cc",
@@ -816,7 +816,7 @@
     "category": "leches",
     "image": "images/changomas/leche_entera_la_serenisima_fort_c_200_cc.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307824-230-230?v=638363829965170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Descremada Check Larga Vida 1l",
@@ -825,7 +825,7 @@
     "category": "leches",
     "image": "images/changomas/leche_descremada_check_larga_vida_1l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315951-230-230?v=638884572394570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Entera Check Larga Vida 1 L",
@@ -834,7 +834,7 @@
     "category": "leches",
     "image": "images/changomas/leche_entera_check_larga_vida_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/355416-230-230?v=638841438251530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Uat Check 0% Lactosa 1l",
@@ -843,7 +843,7 @@
     "category": "leches",
     "image": "images/changomas/leche_uat_check_0_lactosa_1l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388325-230-230?v=639190270687070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Entera Las Tres Niñas Clásica 1 L",
@@ -852,7 +852,7 @@
     "category": "leches",
     "image": "images/changomas/leche_entera_las_tres_ninas_clasica_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/326114-230-230?v=638536413815600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Las Tres Niñas Liviana 1 L",
@@ -861,7 +861,7 @@
     "category": "leches",
     "image": "images/changomas/leche_las_tres_ninas_liviana_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320775-230-230?v=638490621691200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Entera Casanto 1 L",
@@ -870,7 +870,7 @@
     "category": "leches",
     "image": "images/changomas/leche_entera_casanto_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311669-230-230?v=638774892436500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Descremada Casanto 1 L",
@@ -879,7 +879,7 @@
     "category": "leches",
     "image": "images/changomas/leche_descremada_casanto_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311667-230-230?v=638774886633400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Descremada Las Tres Niñas Con Proteína 1l",
@@ -888,7 +888,7 @@
     "category": "leches",
     "image": "images/changomas/leche_descremada_las_tres_ninas_con_proteina_1l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388132-230-230?v=639179964941730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche Entera La Serenísima Multivitaminas 3% 1 L",
@@ -897,7 +897,7 @@
     "category": "leches",
     "image": "images/changomas/leche_entera_la_serenisima_multivitaminas_3_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/266127-230-230?v=638736045324530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallitas Húmedas Q-Soft Premium 25u",
@@ -906,7 +906,7 @@
     "category": "pañales",
     "image": "images/changomas/toallitas_humedas_q_soft_premium_25u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/240876-230-230?v=639244746085570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja De Baño Slow Baby Para Niños 1 U",
@@ -915,7 +915,7 @@
     "category": "pañales",
     "image": "images/changomas/esponja_de_bano_slow_baby_para_ninos_1_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/379121-230-230?v=639082272918470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallitas Húmedas Ideal Aloe Vera Doy Pack 50 U",
@@ -924,7 +924,7 @@
     "category": "pañales",
     "image": "images/changomas/toallitas_humedas_ideal_aloe_vera_doy_pack_50_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/318165-230-230?v=638457897888000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jabón En Barra Baby Dove Humectación Sensible 75 G",
@@ -933,7 +933,7 @@
     "category": "pañales",
     "image": "images/changomas/jabon_en_barra_baby_dove_humectacion_sensible_75_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325497-230-230?v=638528097818370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jabón En Barra Dove Humectación 75g",
@@ -942,7 +942,7 @@
     "category": "pañales",
     "image": "images/changomas/jabon_en_barra_dove_humectacion_75g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325494-230-230?v=639305424472130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallitas Húmedas Con Q-Soft Aloe Y Vitamina E 50 U",
@@ -951,7 +951,7 @@
     "category": "pañales",
     "image": "images/changomas/toallitas_humedas_con_q_soft_aloe_y_vitamina_e_50_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/360218-230-230?v=638918970050070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallitas Humedas Antibacterial Q-Soft 30 Un",
@@ -960,7 +960,7 @@
     "category": "pañales",
     "image": "images/changomas/toallitas_humedas_antibacterial_q_soft_30_un.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/240932-230-230?v=637867895339730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallitas Húmedas Ideal Con Aloe Vera 40 U",
@@ -969,7 +969,7 @@
     "category": "pañales",
     "image": "images/changomas/toallitas_humedas_ideal_con_aloe_vera_40_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/385287-230-230?v=639141969052270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallas Humedas Soul Baby Con Aloe Y Vit E 50un",
@@ -978,7 +978,7 @@
     "category": "pañales",
     "image": "images/changomas/toallas_humedas_soul_baby_con_aloe_y_vit_e_50un.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/270913-230-230?v=638895882201400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Toallitas Húmedas Duffy Ultra Suaves 48 U",
@@ -987,25 +987,16 @@
     "category": "pañales",
     "image": "images/changomas/toallitas_humedas_duffy_ultra_suaves_48_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/360745-230-230?v=638926776575000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pollo Entero Fresco 2.700kg",
-    "price": 2989.0,
+    "price": 3789.0,
     "market": "terra",
     "category": "carnes",
     "image": "images/changomas/pollo_entero_fresco_2_700kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/394790-230-230?v=639280129323530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Muslo Congelado 600g",
-    "price": 4999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/muslo_congelado_600g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/397895-230-230?v=639305270212500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pollo 1/4 Trasero Congelado 2 Kg",
@@ -1014,7 +1005,7 @@
     "category": "carnes",
     "image": "images/changomas/pollo_1_4_trasero_congelado_2_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/361019-230-230?v=638931894079800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pollo Condimentado 3kg",
@@ -1023,7 +1014,16 @@
     "category": "carnes",
     "image": "images/changomas/pollo_condimentado_3kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/400988-230-230?v=639335477209700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Muslo Congelado 600g",
+    "price": 6789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/muslo_congelado_600g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/397895-230-230?v=639305270212500000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pata Congelada 600g",
@@ -1032,7 +1032,7 @@
     "category": "carnes",
     "image": "images/changomas/pata_congelada_600g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/397758-230-230?v=639304488234400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Muslo De Pollo 1 Kg",
@@ -1041,7 +1041,7 @@
     "category": "carnes",
     "image": "images/changomas/muslo_de_pollo_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333685-230-230?v=638931324323200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Patas De Pollo 1,5 Kg",
@@ -1050,7 +1050,7 @@
     "category": "carnes",
     "image": "images/changomas/patas_de_pollo_1_5_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333683-230-230?v=638931324388370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Suprema De Pollo Congelada 2 Kg",
@@ -1059,7 +1059,7 @@
     "category": "carnes",
     "image": "images/changomas/suprema_de_pollo_congelada_2_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/245187-230-230?v=638931324041930000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pavita Sadia 4kg",
@@ -1068,7 +1068,7 @@
     "category": "carnes",
     "image": "images/changomas/pavita_sadia_4kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/399978-230-230?v=639319814307130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Filet De Pechuga Sin Hueso 1,5 Kg",
@@ -1077,7 +1077,7 @@
     "category": "carnes",
     "image": "images/changomas/filet_de_pechuga_sin_hueso_1_5_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333198-230-230?v=638931324507270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Rallado La Quesera 100 G",
@@ -1086,7 +1086,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_rallado_la_quesera_100_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/329186-230-230?v=638573457679600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Rallado La Serenísima Reggianito 35 G",
@@ -1095,7 +1095,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_rallado_la_serenisima_reggianito_35_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273109-230-230?v=639123022571970000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Rallado La Paulina 40g",
@@ -1104,7 +1104,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_rallado_la_paulina_40g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/395270-230-230?v=639283573360070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Crema La Paulina Tradicional 290 G",
@@ -1113,7 +1113,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_crema_la_paulina_tradicional_290_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/242213-230-230?v=639008950450030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Crema La Paulina Light 290 G",
@@ -1122,7 +1122,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_crema_la_paulina_light_290_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/242234-230-230?v=639008950700000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Crema Check 290 G",
@@ -1131,7 +1131,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_crema_check_290_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320418-230-230?v=638884573770600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Crema Check Descremado 290 G",
@@ -1140,7 +1140,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_crema_check_descremado_290_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320419-230-230?v=638884573697830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Untable Tonadita Gruyere 180 G",
@@ -1149,7 +1149,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_untable_tonadita_gruyere_180_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283915-230-230?v=638206474567500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Untable Tonadita Jamón 180 G",
@@ -1158,7 +1158,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_untable_tonadita_jamon_180_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283911-230-230?v=638206474553730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Ricotta Tregar Light 290 G",
@@ -1167,7 +1167,7 @@
     "category": "fiambres",
     "image": "images/changomas/ricotta_tregar_light_290_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287053-230-230?v=638225481693630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Maní Salado Maní King Sin Piel 100 G",
@@ -1176,7 +1176,7 @@
     "category": "snacks",
     "image": "images/changomas/mani_salado_mani_king_sin_piel_100_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/326506-230-230?v=638737776338500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aritos De Arroz Sabor Crema Y Cebolla Dos Hermanos 80 Gr",
@@ -1185,7 +1185,7 @@
     "category": "snacks",
     "image": "images/changomas/aritos_de_arroz_sabor_crema_y_cebolla_dos_hermanos_80_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/232637-230-230?v=637859706375570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletita Pizza Saladix 100 Gr",
@@ -1194,7 +1194,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_pizza_saladix_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224780-230-230?v=637855393136900000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletita Jamon Saladix 100 Gr",
@@ -1203,16 +1203,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_jamon_saladix_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224759-230-230?v=637855393061300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Galletitas Rex 125g",
-    "price": 2699.0,
-    "market": "terra",
-    "category": "snacks",
-    "image": "images/changomas/galletitas_rex_125g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/240883-230-230?v=639219738052900000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Maní Salado Maní King Sin Piel 350 G",
@@ -1221,7 +1212,7 @@
     "category": "snacks",
     "image": "images/changomas/mani_salado_mani_king_sin_piel_350_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311819-230-230?v=638402493856030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletita Club Social Original 144g",
@@ -1230,7 +1221,7 @@
     "category": "snacks",
     "image": "images/changomas/galletita_club_social_original_144g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316415-230-230?v=638441589895030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas Snacks Kesitas Queso 250 G",
@@ -1239,7 +1230,7 @@
     "category": "snacks",
     "image": "images/changomas/galletitas_snacks_kesitas_queso_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325520-230-230?v=638530365666630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas Snacks Rex Sabor Original 225 G",
@@ -1248,16 +1239,25 @@
     "category": "snacks",
     "image": "images/changomas/galletitas_snacks_rex_sabor_original_225_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325521-230-230?v=638530365669300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Palitos Pehuamar Queso 165g",
-    "price": 3799.0,
+    "name": "Papas Fritas Tubo Aliada Sabor Original 140 G",
+    "price": 3999.0,
     "market": "terra",
     "category": "snacks",
-    "image": "images/changomas/palitos_pehuamar_queso_165g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290288-230-230?v=638247729894230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/papas_fritas_tubo_aliada_sabor_original_140_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373173-230-230?v=639021066149230000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Papas Fritas Tubo Aliada Sabor Crema Y Cebolla 140 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/papas_fritas_tubo_aliada_sabor_crema_y_cebolla_140_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/386406-230-230?v=639155712223700000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos De Maíz Granix Tradicionales 160 G",
@@ -1266,7 +1266,7 @@
     "category": "cereales",
     "image": "images/changomas/copos_de_maiz_granix_tradicionales_160_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/206441-230-230?v=639130843707300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereales Naturitos Granix Sabor Dulce De Leche 90 G",
@@ -1275,7 +1275,7 @@
     "category": "cereales",
     "image": "images/changomas/cereales_naturitos_granix_sabor_dulce_de_leche_90_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325523-230-230?v=638530365677100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereal Azucarado Skarchitos 240 Gr",
@@ -1284,7 +1284,7 @@
     "category": "cereales",
     "image": "images/changomas/cereal_azucarado_skarchitos_240_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304044-230-230?v=638334237727170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereal Check Ositos Azucarados 200 G",
@@ -1293,7 +1293,7 @@
     "category": "cereales",
     "image": "images/changomas/cereal_check_ositos_azucarados_200_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/303999-230-230?v=638841474258500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereal Check Anillos De Colores Frutal 200 G",
@@ -1302,7 +1302,7 @@
     "category": "cereales",
     "image": "images/changomas/cereal_check_anillos_de_colores_frutal_200_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307069-230-230?v=638841300042500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereal Bolitas Check Chocolate 200 G",
@@ -1311,7 +1311,7 @@
     "category": "cereales",
     "image": "images/changomas/cereal_bolitas_check_chocolate_200_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307063-230-230?v=638361885896300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos De Cereal Granix 400 Gr",
@@ -1320,7 +1320,7 @@
     "category": "cereales",
     "image": "images/changomas/copos_de_cereal_granix_400_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/300707-230-230?v=638307669743470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Barra Proteica Integra De Pasta De Maní Y Arándanos 43 G",
@@ -1329,7 +1329,7 @@
     "category": "cereales",
     "image": "images/changomas/barra_proteica_integra_de_pasta_de_mani_y_arandanos_43_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342374-230-230?v=638697043020230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereal Avena Y Trigo Con Frutilla Granix 180 Gr",
@@ -1338,7 +1338,7 @@
     "category": "cereales",
     "image": "images/changomas/cereal_avena_y_trigo_con_frutilla_granix_180_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/164302-230-230?v=637835135365130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Granola Crocante Granix Coco Y Miel 350 G",
@@ -1347,7 +1347,7 @@
     "category": "cereales",
     "image": "images/changomas/granola_crocante_granix_coco_y_miel_350_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/346269-230-230?v=638737777459370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Para Perro Húmedo King Food Carne Pouch 100 Gr",
@@ -1356,7 +1356,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_para_perro_humedo_king_food_carne_pouch_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/217346-230-230?v=637854084371300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Humedo Perro Carne Pets Class X 100 Grs",
@@ -1365,7 +1365,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_humedo_perro_carne_pets_class_x_100_grs.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/191936-230-230?v=637841673450400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Perro Razas Grandes Carne Pedigree 100 Gr",
@@ -1374,7 +1374,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_perro_razas_grandes_carne_pedigree_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289920-230-230?v=638242762701270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Adulto Raza Peq Carne Pouch Pedigree 100 Gr",
@@ -1383,7 +1383,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_adulto_raza_peq_carne_pouch_pedigree_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289916-230-230?v=638242762684400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Perro Razas Grandes Pollo Pedigree 100 Gr",
@@ -1392,7 +1392,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_perro_razas_grandes_pollo_pedigree_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289910-230-230?v=638242762659100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Adulto Raza Peq Pollo Pedigree Pouch 100 Gr",
@@ -1401,7 +1401,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_adulto_raza_peq_pollo_pedigree_pouch_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289917-230-230?v=638242762688000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Humedo Perro Pouch Adulto Pedigree 100 Gr",
@@ -1410,7 +1410,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_humedo_perro_pouch_adulto_pedigree_100_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289914-230-230?v=638242762677200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Snack Dentastix Razas Medianas Pedigree X 7un",
@@ -1419,7 +1419,7 @@
     "category": "perros",
     "image": "images/changomas/snack_dentastix_razas_medianas_pedigree_x_7un.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236388-230-230?v=637861308075830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Snack Biscrok Multi Pedigree X 500gr",
@@ -1428,7 +1428,7 @@
     "category": "perros",
     "image": "images/changomas/snack_biscrok_multi_pedigree_x_500gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236392-230-230?v=637861308103800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Perro Raza Adultos Carne 3kg",
@@ -1437,7 +1437,7 @@
     "category": "perros",
     "image": "images/changomas/alimento_perro_raza_adultos_carne_3kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283230-230-230?v=638198805897570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Humedo Gato Salmon Rosado Pets Class X85gr",
@@ -1446,7 +1446,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_humedo_gato_salmon_rosado_pets_class_x85gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/191930-230-230?v=637841673434400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Adulto Salmon Pouch Whiskas 85 Gr",
@@ -1455,7 +1455,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_adulto_salmon_pouch_whiskas_85_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290887-230-230?v=638249889979630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Adulto Carne Pouch Whiskas 85 Gr",
@@ -1464,7 +1464,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_adulto_carne_pouch_whiskas_85_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290890-230-230?v=638249889991270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Adulto Sardina Pouch Whiskas 85 Gr",
@@ -1473,7 +1473,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_adulto_sardina_pouch_whiskas_85_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290886-230-230?v=638249889975600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Gato Pavo Pocuh Whiskas 85 Gr",
@@ -1482,7 +1482,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_gato_pavo_pocuh_whiskas_85_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290885-230-230?v=638249889969800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Humedo Pouch Pescado Souffle Whiskas 85gr",
@@ -1491,7 +1491,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_humedo_pouch_pescado_souffle_whiskas_85gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236337-230-230?v=637861306709200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Adulto Pollo Pouch Whiskas 85 Gr",
@@ -1500,7 +1500,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_adulto_pollo_pouch_whiskas_85_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290884-230-230?v=638249889965600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento Húmedo Adultos Pollo Cat Chow X85gr",
@@ -1509,7 +1509,7 @@
     "category": "gatos",
     "image": "images/changomas/alimento_humedo_adultos_pollo_cat_chow_x85gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/255416-230-230?v=637952567266070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Piedras Sanitarias Aliada 2 Kg",
@@ -1518,7 +1518,7 @@
     "category": "gatos",
     "image": "images/changomas/piedras_sanitarias_aliada_2_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/276531-230-230?v=638938027616800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Piedras Sanitarias Pets Class 2 Kg",
@@ -1527,7 +1527,7 @@
     "category": "perros",
     "image": "images/changomas/piedras_sanitarias_pets_class_2_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302952-230-230?v=638322141969230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Boral Hoja Simple 30m 4u",
@@ -1536,7 +1536,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_boral_hoja_simple_30m_4u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388098-230-230?v=639179101131630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Aliada Simple Hoja 30 M 4u",
@@ -1545,7 +1545,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_aliada_simple_hoja_30_m_4u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/265426-230-230?v=638938026698470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higienico Campanita Soft Simple Hoja 4 U 30 Mt",
@@ -1554,7 +1554,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_campanita_soft_simple_hoja_4_u_30_mt.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/258260-230-230?v=638735905708600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Higienol Fresh Hoja Simple 30 M 4 U",
@@ -1563,7 +1563,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_higienol_fresh_hoja_simple_30_m_4_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/298987-230-230?v=638779842298700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higienico Elegante Blanco Hoja Simple 4u",
@@ -1572,7 +1572,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_elegante_blanco_hoja_simple_4u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/263221-230-230?v=638034429954730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Felpita Hoja Simple 30 M 4 U",
@@ -1581,7 +1581,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_felpita_hoja_simple_30_m_4_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/321957-230-230?v=638893068192330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Felpita Premium Doble Hoja 4 U 20 M",
@@ -1590,7 +1590,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_felpita_premium_doble_hoja_4_u_20_m.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/339786-230-230?v=638743747016570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Boral Doble Hoja 30m 4u",
@@ -1599,7 +1599,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_boral_doble_hoja_30m_4u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388097-230-230?v=639179101072400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higienico Elegante Simple Hoja 30 M 6 U",
@@ -1608,7 +1608,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_elegante_simple_hoja_30_m_6_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/280451-230-230?v=638883570044270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel Higiénico Boral Hoja Simple 80m 4u",
@@ -1617,7 +1617,7 @@
     "category": "papeles",
     "image": "images/changomas/papel_higienico_boral_hoja_simple_80m_4u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388085-230-230?v=639179100558300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Fina Aliada 500 G",
@@ -1626,7 +1626,7 @@
     "category": "sal",
     "image": "images/changomas/sal_fina_aliada_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307163-230-230?v=638884410575000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Gruesa Aliada 1 Kg",
@@ -1635,7 +1635,7 @@
     "category": "sal",
     "image": "images/changomas/sal_gruesa_aliada_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/275199-230-230?v=638884410723530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Check Fina 500 G",
@@ -1644,7 +1644,7 @@
     "category": "sal",
     "image": "images/changomas/sal_check_fina_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315876-230-230?v=638888989507530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Gruesa Paquete Celusal 500 Gr",
@@ -1653,7 +1653,7 @@
     "category": "sal",
     "image": "images/changomas/sal_gruesa_paquete_celusal_500_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/184708-230-230?v=637841630992630000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Entrefina Celusal Para Parrilla Paquete 500gr",
@@ -1662,7 +1662,7 @@
     "category": "sal",
     "image": "images/changomas/sal_entrefina_celusal_para_parrilla_paquete_500gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/206455-230-230?v=637850833965270000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pimienta Negra Molida Dos Anclas 25 Gr",
@@ -1671,7 +1671,7 @@
     "category": "sal",
     "image": "images/changomas/pimienta_negra_molida_dos_anclas_25_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381080-230-230?v=639096252199570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Fina Celusal Paquete 500 Gr",
@@ -1680,7 +1680,7 @@
     "category": "sal",
     "image": "images/changomas/sal_fina_celusal_paquete_500_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163166-230-230?v=637835133837530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pimienta Negra La Campagnola Molida 23 G",
@@ -1689,7 +1689,7 @@
     "category": "sal",
     "image": "images/changomas/pimienta_negra_la_campagnola_molida_23_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/238513-230-230?v=637862173044800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Fina Celusal Estuche 500 Gr",
@@ -1698,7 +1698,7 @@
     "category": "sal",
     "image": "images/changomas/sal_fina_celusal_estuche_500_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/282454-230-230?v=638191785764830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal Entrefina Parrillera Dos Anclas 500 Gr",
@@ -1707,7 +1707,7 @@
     "category": "sal",
     "image": "images/changomas/sal_entrefina_parrillera_dos_anclas_500_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381069-230-230?v=639096247000570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Salchichas Aliada 6u 190g",
@@ -1716,16 +1716,7 @@
     "category": "fiambres",
     "image": "images/changomas/salchichas_aliada_6u_190g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388812-230-230?v=639197167031730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Salchichas Tuki Cortas 6 U 190 G",
-    "price": 1819.0,
-    "market": "terra",
-    "category": "fiambres",
-    "image": "images/changomas/salchichas_tuki_cortas_6_u_190_g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/361068-230-230?v=638932183597800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Salchichas Unión Ganadera Cortas 6 U 190 G",
@@ -1734,7 +1725,7 @@
     "category": "fiambres",
     "image": "images/changomas/salchichas_union_ganadera_cortas_6_u_190_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/331378-230-230?v=638593545937200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Cheddar Check 8 Fetas 120 G",
@@ -1743,7 +1734,16 @@
     "category": "fiambres",
     "image": "images/changomas/queso_cheddar_check_8_fetas_120_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373719-230-230?v=639033918062830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Salchichas Unión Ganadera Clásicas 6u 230g",
+    "price": 2053.35,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_union_ganadera_clasicas_6u_230g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/393970-230-230?v=639264786997600000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Paleta Aliada Feteada 200 G",
@@ -1752,7 +1752,7 @@
     "category": "fiambres",
     "image": "images/changomas/paleta_aliada_feteada_200_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/383389-230-230?v=639118620636070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jamón Cocido Nuestra Fiambrería Campo Austral Trozado 150 G",
@@ -1761,7 +1761,7 @@
     "category": "fiambres",
     "image": "images/changomas/jamon_cocido_nuestra_fiambreria_campo_austral_trozado_150_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/384749-230-230?v=639136029726030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jamón Cocido Natural Check Feteado 130 G",
@@ -1770,7 +1770,7 @@
     "category": "fiambres",
     "image": "images/changomas/jamon_cocido_natural_check_feteado_130_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/383391-230-230?v=639118620748800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Salchichas Swift Clásicas 6 U 225 G",
@@ -1779,7 +1779,7 @@
     "category": "fiambres",
     "image": "images/changomas/salchichas_swift_clasicas_6_u_225_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273561-230-230?v=638120938256430000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Salchichas Paty Viena Clásica 230 G 6u",
@@ -1788,7 +1788,7 @@
     "category": "hamburguesas",
     "image": "images/changomas/salchichas_paty_viena_clasica_230_g_6u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/310555-230-230?v=638665052424770000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso Cheddar Tonadita 10 Fetas 120 G",
@@ -1797,7 +1797,7 @@
     "category": "fiambres",
     "image": "images/changomas/queso_cheddar_tonadita_10_fetas_120_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354690-230-230?v=639168690537330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja Check Ultrafina 1un",
@@ -1806,7 +1806,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_check_ultrafina_1un.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296154-230-230?v=638901936242100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Velas Check 4 U 15 X 95 Mm",
@@ -1815,7 +1815,7 @@
     "category": "limpieza",
     "image": "images/changomas/velas_check_4_u_15_x_95_mm.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353906-230-230?v=638826674988200000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja Lavavaj Pintada Lisa Virulana 1u",
@@ -1824,7 +1824,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_lavavaj_pintada_lisa_virulana_1u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350455-230-230?v=638786985445500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja Task Multiuso",
@@ -1833,7 +1833,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_task_multiuso.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373808-230-230?v=639034764280400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja Multiuso Virulana 1 U",
@@ -1842,7 +1842,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_multiuso_virulana_1_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350453-230-230?v=638786984563770000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja Virulana Cuadraditos 1u",
@@ -1851,7 +1851,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_virulana_cuadraditos_1u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350452-230-230?v=638786983695170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja Sed Metal Hogar Acero Inoxidable",
@@ -1860,7 +1860,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_sed_metal_hogar_acero_inoxidable.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/277571-230-230?v=638158198224030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Paño Multiuso Check Amarillo 1 U",
@@ -1869,7 +1869,7 @@
     "category": "limpieza",
     "image": "images/changomas/pano_multiuso_check_amarillo_1_u.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/254716-230-230?v=638841456450430000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Trapo Piso Check Gris 47 X 50 Cm",
@@ -1878,7 +1878,7 @@
     "category": "limpieza",
     "image": "images/changomas/trapo_piso_check_gris_47_x_50_cm.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/280126-230-230?v=638905356653100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Esponja De Acero Inoxidable Mortimer 1 Un",
@@ -1887,7 +1887,7 @@
     "category": "limpieza",
     "image": "images/changomas/esponja_de_acero_inoxidable_mortimer_1_un.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/252958-230-230?v=637935177826530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Capuccino Instantaneo La Virginia Doypack X 125g",
@@ -1896,7 +1896,7 @@
     "category": "cafes",
     "image": "images/changomas/capuccino_instantaneo_la_virginia_doypack_x_125g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/364348-230-230?v=638965862314800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café La Morenita En Saquitos Intenso 20saq",
@@ -1905,7 +1905,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_la_morenita_en_saquitos_intenso_20saq.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207193-230-230?v=638965860613530000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café La Virginia En Saquitos 20saq",
@@ -1914,7 +1914,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_la_virginia_en_saquitos_20saq.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218246-230-230?v=637854286787100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café Cabrales En Saquitos 18saq",
@@ -1923,7 +1923,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_cabrales_en_saquitos_18saq.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207118-230-230?v=637850837701730000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café Molido La Morenita Intenso 250gr",
@@ -1932,7 +1932,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_morenita_intenso_250gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218240-230-230?v=638965824955570000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cafe Instantaneo Clasico Doy Pack La Virginia 170 Gr",
@@ -1941,7 +1941,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_instantaneo_clasico_doy_pack_la_virginia_170_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207115-230-230?v=638965860526300000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café Molido La Morenita Tostado 250 G",
@@ -1950,7 +1950,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_morenita_tostado_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353692-230-230?v=638826560135230000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café Molido La Virginia Tostado 250 G",
@@ -1959,7 +1959,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_virginia_tostado_250_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353686-230-230?v=638826562229670000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café Instantáneo Nescafé® Nestlé Tradición 100 G",
@@ -1968,7 +1968,7 @@
     "category": "cafes",
     "image": "images/changomas/cafe_instantaneo_nescafe_nestle_tradicion_100_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/331420-230-230?v=639136009930170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café Molido La Planta De Café Torrado 500 Gr",
@@ -1977,6 +1977,6 @@
     "category": "cafes",
     "image": "images/changomas/cafe_molido_la_planta_de_cafe_torrado_500_gr.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/245060-230-230?v=637874050205700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   }
 ]

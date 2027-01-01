@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Leche Chocolatada NESQUIK® x200ml.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_chocolatada_nesquik_x200ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29015.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche Lv Chocolatada Menos Azúcar Nesquik x 200cc.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_lv_chocolatada_menos_azucar_nesquik_x_200cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000035000/35515.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche Larga Vida Parcialmente Descremada Chocolate Blanco Las Tres Niñas x 200 g.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_larga_vida_parcialmente_descremada_chocolate_blanco_la.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000042000/42387.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida Láctea Frutilla Tetra La Serenísima x 200 cc.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/bebida_lactea_frutilla_tetra_la_serenisima_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26631.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida Láctea Vainilla Tetra La Serenísima x 200 cc.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/bebida_lactea_vainilla_tetra_la_serenisima_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26630.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "NESTLÉ® Chocolatada Lista para Tomar x 190ml",
+    "price": 1425.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/nestle_chocolatada_lista_para_tomar_x_190ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29980.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche LV Entera Clásica Fortificada c/ Vitamina 3% La Serenísima x 200 cc.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_lv_entera_clasica_fortificada_c_vitamina_3_la_serenisi.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14529.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche L.V. Descremada La Anónima x 1 lt.",
+    "price": 1799.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_l_v_descremada_la_anonima_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1825.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche L.V. Entera La Anónima x 1 lt.",
+    "price": 1799.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_l_v_entera_la_anonima_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1824.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche L.V. La Anónima Entera x 1 Lt.",
+    "price": 1799.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_l_v_la_anonima_entera_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2270.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

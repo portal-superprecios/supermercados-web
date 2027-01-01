@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Agua Mineral sin gas Cellier x 2 lt.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_cellier_x_2_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1028.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 500 Ml",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000017000/17359.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineral sin gas Bonaqua x 500 cc.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_bonaqua_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000004000/4297.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineral s/Gas Villa del Sur x 600 cc.",
+    "price": 2250.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_villa_del_sur_x_600_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000008000/8240.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineral sin Gas Sierra de los Padres x 2 Lt.",
+    "price": 2250.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_sierra_de_los_padres_x_2_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000004000/4024.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 1,5 Lt",
+    "price": 2500.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26424.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineral s/Gas Bonaqua x 1,5 Lt.",
+    "price": 2650.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_bonaqua_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000008000/8091.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Eco de los Andes sin gas Botella 850cc x1",
+    "price": 2850.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_eco_de_los_andes_sin_gas_botella_850cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22496.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineral sin gas Villavicencio Sport x 750 cc.",
+    "price": 2900.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_villavicencio_sport_x_750_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3768.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 2,25 Lt",
+    "price": 2900.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_2_25_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000017000/17360.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Energizante Speed x 250 cc.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/energizante_speed_x_250_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2663.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida Fresh Blue Full Sport x 500 cc.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_fresh_blue_full_sport_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30441.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Isotónica Gatorade Manzana Botella 500cc x1",
+    "price": 2200.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/isotonica_gatorade_manzana_botella_500cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2606.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Isotónica Gatorade Frutas Tropicales Botella 500cc x1",
+    "price": 2200.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/isotonica_gatorade_frutas_tropicales_botella_500cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10703.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Isotónica Gatorade Cool Blue Botella 500cc x1",
+    "price": 2200.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/isotonica_gatorade_cool_blue_botella_500cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2603.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida Energizante Speed x 473 cc.",
+    "price": 2325.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_energizante_speed_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22482.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida de Moras Pet Gatorade Sin Azúcar x 400 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/bebida_de_moras_pet_gatorade_sin_azucar_x_400_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000031000/31332.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida de Fresa y Kiwi Pet Gatorade Sin Azúcar x 400 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/bebida_de_fresa_y_kiwi_pet_gatorade_sin_azucar_x_400_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000031000/31331.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Uva 500 Ml",
+    "price": 2550.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_uva_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24676.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Mountain Blast 500 Ml",
+    "price": 2950.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_mountain_blast_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2679.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

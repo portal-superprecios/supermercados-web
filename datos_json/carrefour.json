@@ -6,7 +6,7 @@
     "category": "aceite",
     "image": "images/carrefour/vinagre_de_alcohol_alcazar_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887367-170-170?v=639161134203500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Vinagre de alcohol Carrefour classic 1 l.",
@@ -15,7 +15,7 @@
     "category": "aceite",
     "image": "images/carrefour/vinagre_de_alcohol_carrefour_classic_1_l.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386610-170-170?v=638318705173300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Vinagre de alcohol Menoyo 1 lt",
@@ -24,7 +24,7 @@
     "category": "aceite",
     "image": "images/carrefour/vinagre_de_alcohol_menoyo_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887361-170-170?v=639161131806770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite de girasol Carrefour Classic alto omega pet 900 cc",
@@ -33,7 +33,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_carrefour_classic_alto_omega_pet_900_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/603859-170-170?v=638700617422870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo de limón Minerva pet 500 cc.",
@@ -42,7 +42,7 @@
     "category": "aceite",
     "image": "images/carrefour/jugo_de_limon_minerva_pet_500_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887355-170-170?v=639161129861770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite en aerosol Carrefour classic girasol 150 cc",
@@ -51,7 +51,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_en_aerosol_carrefour_classic_girasol_150_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386710-170-170?v=638318705632130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite de girasol Cocinero 900 cc",
@@ -60,7 +60,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_cocinero_900_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914020-170-170?v=639222230580230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite en aerosol Natura 120 cc",
@@ -69,7 +69,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_en_aerosol_natura_120_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887336-170-170?v=639161112420600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite de girasol Natura 900 cc",
@@ -78,7 +78,7 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_natura_900_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/884089-170-170?v=639159346616130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aceite de girasol alto omega Carrefour Classic pet 1.5 lts",
@@ -87,16 +87,16 @@
     "category": "aceite",
     "image": "images/carrefour/aceite_de_girasol_alto_omega_carrefour_classic_pet_1_5_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/985417-170-170?v=639300875881270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua mineralizada sin gas Cellier Favaloro 2 lts",
-    "price": 1040.0,
+    "price": 1600.0,
     "market": "zenith",
     "category": "aguas",
     "image": "images/carrefour/agua_mineralizada_sin_gas_cellier_favaloro_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821619-170-170?v=639083181510400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua mineral sin gas Carrefour Classic 2 lts",
@@ -105,7 +105,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineral_sin_gas_carrefour_classic_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821568-170-170?v=639083181499770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Soda Carrefour Classic sifón 2 lts",
@@ -114,7 +114,7 @@
     "category": "aguas",
     "image": "images/carrefour/soda_carrefour_classic_sifon_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822766-170-170?v=639083181838400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua saborizada limoneto H2OH con gas 2,25 lts",
@@ -123,7 +123,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_saborizada_limoneto_h2oh_con_gas_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308966-170-170?v=638146793786800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua saborizada citrus H2OH con gas 2,25 lts",
@@ -132,7 +132,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_saborizada_citrus_h2oh_con_gas_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308969-170-170?v=638146793790100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Soda saldan sifón 2 lts",
@@ -141,7 +141,7 @@
     "category": "aguas",
     "image": "images/carrefour/soda_saldan_sifon_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823091-170-170?v=639083181889830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua mineral sin gas Villavicencio 2 lts",
@@ -150,7 +150,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineral_sin_gas_villavicencio_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/915181-170-170?v=639226574968600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua mineralizada sin gas Glaciar bajo sodio 2 lts",
@@ -159,7 +159,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineralizada_sin_gas_glaciar_bajo_sodio_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821219-170-170?v=639126407341430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua mineral sin gas Villa del Sur 2,25 lts",
@@ -168,7 +168,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_mineral_sin_gas_villa_del_sur_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939569-170-170?v=639258552395600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Agua saborizada de pera Aquarius 2,25 lts",
@@ -177,7 +177,7 @@
     "category": "aguas",
     "image": "images/carrefour/agua_saborizada_de_pera_aquarius_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/332328-170-170?v=638211437920170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Molinos Ala largo fino 00000 bolsa 500 g.",
@@ -186,7 +186,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_molinos_ala_largo_fino_00000_bolsa_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890068-170-170?v=639167119942330000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz blanco Shangrila 1 kg",
@@ -195,7 +195,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_blanco_shangrila_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890112-170-170?v=639167133448600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz largo fino 00000 Carrefour Classic en bolsa 1 kg.",
@@ -204,7 +204,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_largo_fino_00000_carrefour_classic_en_bolsa_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537494-170-170?v=638549455207900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz integral Gallo en bolsa 500 g",
@@ -213,7 +213,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_integral_gallo_en_bolsa_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914014-170-170?v=639222229384030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz parboil Carrefour Classic en bolsa 1 kg.",
@@ -222,7 +222,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_parboil_carrefour_classic_en_bolsa_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890089-170-170?v=639167125887400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz parboil Gallo oro en bolsa 500 g",
@@ -231,7 +231,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_parboil_gallo_oro_en_bolsa_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914012-170-170?v=639222228918870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz largo fino 00000 Dos Hermanos bolsa 1 kg.",
@@ -240,7 +240,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_largo_fino_00000_dos_hermanos_bolsa_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890062-170-170?v=639167119017900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz doble Gallo 500 g",
@@ -249,7 +249,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_doble_gallo_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/938810-170-170?v=639257815429330000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz parboil Dos Hermanos bolsa 1 kg.",
@@ -258,7 +258,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_parboil_dos_hermanos_bolsa_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890063-170-170?v=639167119175600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz largo fino Molinos Ala 1 kg.",
@@ -267,7 +267,7 @@
     "category": "arroz",
     "image": "images/carrefour/arroz_largo_fino_molinos_ala_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890067-170-170?v=639167119789670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Osobuco de Novillo x kg",
@@ -276,7 +276,7 @@
     "category": "carnes",
     "image": "images/carrefour/osobuco_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910263-170-170?v=639215431885300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Picada especial de Novillito x kg",
@@ -285,7 +285,7 @@
     "category": "carnes",
     "image": "images/carrefour/picada_especial_de_novillito_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907440-170-170?v=639205081899800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Asado de Novillo x kg",
@@ -294,7 +294,7 @@
     "category": "carnes",
     "image": "images/carrefour/asado_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907430-170-170?v=639205077807130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Tapa de asado de Novillo x kg",
@@ -303,7 +303,7 @@
     "category": "carnes",
     "image": "images/carrefour/tapa_de_asado_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910314-170-170?v=639215504365700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Roast Beef de Novillo x kg",
@@ -312,7 +312,7 @@
     "category": "carnes",
     "image": "images/carrefour/roast_beef_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910296-170-170?v=639215456081070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Asado de Novillito x kg",
@@ -321,7 +321,7 @@
     "category": "carnes",
     "image": "images/carrefour/asado_de_novillito_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907429-170-170?v=639205077465400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Paleta de Novillo x kg",
@@ -330,7 +330,7 @@
     "category": "carnes",
     "image": "images/carrefour/paleta_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910264-170-170?v=639215432765730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bife ancho de Novillo x kg",
@@ -339,7 +339,7 @@
     "category": "carnes",
     "image": "images/carrefour/bife_ancho_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907131-170-170?v=639205059863670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Milanesa bola de lomo de Novillo x kg",
@@ -348,7 +348,7 @@
     "category": "carnes",
     "image": "images/carrefour/milanesa_bola_de_lomo_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910220-170-170?v=639215415616130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Milanesa de cuadrada de Novillo x kg",
@@ -357,7 +357,7 @@
     "category": "carnes",
     "image": "images/carrefour/milanesa_de_cuadrada_de_novillo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910230-170-170?v=639215419951130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza blanca Quilmes Bajo cero en lata 473 ml",
@@ -366,7 +366,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_blanca_quilmes_bajo_cero_en_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794065-170-170?v=639046435614430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza ipa República Artesanal en lata 473 ml",
@@ -375,7 +375,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_ipa_republica_artesanal_en_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/909831-170-170?v=639213840338900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Amber República Artesanal en lata 473 ml",
@@ -384,7 +384,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_amber_republica_artesanal_en_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795840-170-170?v=639051429914900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Lager República Artesanal en lata 473 ml",
@@ -393,7 +393,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_lager_republica_artesanal_en_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795841-170-170?v=639051430046000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza negra Quilmes Stout 473 ml",
@@ -402,16 +402,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_negra_quilmes_stout_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/793988-170-170?v=639046367251100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Cerveza blanca sin alcohol Corona 0.0% 330 ml",
-    "price": 2410.85,
-    "market": "zenith",
-    "category": "cervezas",
-    "image": "images/carrefour/cerveza_blanca_sin_alcohol_corona_0_0_330_ml.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794055-170-170?v=639046433308470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza sin alcohol 0.0 Corona en lata 473 ml",
@@ -420,7 +411,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_sin_alcohol_0_0_corona_en_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795839-170-170?v=639051429780100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza rubia Andes Origen 473 ml",
@@ -429,7 +420,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_rubia_andes_origen_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794067-170-170?v=639046436106330000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza roja Andes 473 ml",
@@ -438,7 +429,7 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_roja_andes_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794066-170-170?v=639046435881900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza rubia Budweiser 473 ml",
@@ -447,7 +438,16 @@
     "category": "cervezas",
     "image": "images/carrefour/cerveza_rubia_budweiser_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794071-170-170?v=639046438987430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza blanca Brahma en lata 710 ml",
+    "price": 3149.25,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_blanca_brahma_en_lata_710_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794064-170-170?v=639046435342830000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Gancia americano 0% en lata 473 ml",
@@ -456,7 +456,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_gancia_americano_0_en_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821598-170-170?v=639087411295700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Serrano Terma Cero 1,35 lts",
@@ -465,7 +465,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_serrano_terma_cero_1_35_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944074-170-170?v=639269023787500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Pomelo Terma Cero 1,35 lts",
@@ -474,7 +474,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_pomelo_terma_cero_1_35_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944095-170-170?v=639269030176270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Cuyano Terma Cero 1,35 lts",
@@ -483,7 +483,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_cuyano_terma_cero_1_35_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822406-170-170?v=639083181749830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Limón Terma Cero 1,35 lts",
@@ -492,7 +492,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_limon_terma_cero_1_35_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944085-170-170?v=639269027713100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Pomelo Terma sin azúcar 1,35 lts",
@@ -501,7 +501,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_pomelo_terma_sin_azucar_1_35_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944097-170-170?v=639269030595430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Limón Terma Light 1,75 lts",
@@ -510,7 +510,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_limon_terma_light_1_75_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944082-170-170?v=639269025752070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Serrano Terma 1,7 lts",
@@ -519,7 +519,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_serrano_terma_1_7_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944066-170-170?v=639269021698830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aperitivo sin alcohol Pomelo Rosado Terma 1,75 lts",
@@ -528,7 +528,7 @@
     "category": "cervezas",
     "image": "images/carrefour/aperitivo_sin_alcohol_pomelo_rosado_terma_1_75_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944078-170-170?v=639269024707270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Vermouth Rosso Cinzano botella 1 lt",
@@ -537,7 +537,7 @@
     "category": "cervezas",
     "image": "images/carrefour/vermouth_rosso_cinzano_botella_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/948543-170-170?v=639274991453100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa naranja Mirinda 2,25 lts",
@@ -546,16 +546,16 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_naranja_mirinda_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308940-170-170?v=638146793674670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa tónica Cunnington suave sin tacc 2,25 lts",
-    "price": 2175.0,
+    "price": 2900.0,
     "market": "zenith",
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_tonica_cunnington_suave_sin_tacc_2_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/796298-170-170?v=639052083855470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa lima limón 7 Up sin azúcar 1,5 lts",
@@ -564,7 +564,7 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_lima_limon_7_up_sin_azucar_1_5_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795196-170-170?v=639047041099370000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa cola Pepsi Black pet 1,5 lts",
@@ -573,7 +573,7 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_cola_pepsi_black_pet_1_5_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/792021-170-170?v=639044523670970000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa tónica Paso de los Toros 1,5 lts",
@@ -582,7 +582,16 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_tonica_paso_de_los_toros_1_5_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308942-170-170?v=639126413150130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa pomelo Paso de los Toros 1,5 lts",
+    "price": 3200.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_pomelo_paso_de_los_toros_1_5_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308939-170-170?v=638146793673900000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa cola Coca Cola Zero 1,25 lts",
@@ -591,7 +600,7 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_cola_coca_cola_zero_1_25_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010264-170-170?v=639325276407500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa cola Pepsi Black pet 2 lts",
@@ -600,7 +609,7 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_cola_pepsi_black_pet_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/792263-170-170?v=639045460332030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa cola regular Pepsi 2 lts.",
@@ -609,7 +618,7 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_cola_regular_pepsi_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/792020-170-170?v=639044483252800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Gaseosa regular Lima Limón 7 Up 2 lts",
@@ -618,16 +627,7 @@
     "category": "gaseosas",
     "image": "images/carrefour/gaseosa_regular_lima_limon_7_up_2_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845492-170-170?v=639111654302470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Gaseosa cola Coca Cola Zero 2,5 lts",
-    "price": 4762.5,
-    "market": "zenith",
-    "category": "gaseosas",
-    "image": "images/carrefour/gaseosa_cola_coca_cola_zero_2_5_lts.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/417139-170-170?v=638356504006730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallón merluza rebozado congelado Porto Bello 150 g.",
@@ -636,7 +636,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/medallon_merluza_rebozado_congelado_porto_bello_150_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/844786-170-170?v=639110955046470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallón de carne Express fp 2 uni",
@@ -645,7 +645,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/medallon_de_carne_express_fp_2_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845170-170-170?v=639111009435530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesa congelada Carrefour 2 u.",
@@ -654,7 +654,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/hamburguesa_congelada_carrefour_2_u.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/176942-170-170?v=637468574870700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallón Not burger quick flow pack 2 uni",
@@ -663,7 +663,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/medallon_not_burger_quick_flow_pack_2_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845085-170-170?v=639110994960430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallones de pollo Lucchetti en bolsa 280 g",
@@ -672,7 +672,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/medallones_de_pollo_lucchetti_en_bolsa_280_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845048-170-170?v=639110988033500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Medallón de carne Paty express en caja 4 uni",
@@ -681,7 +681,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/medallon_de_carne_paty_express_en_caja_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845098-170-170?v=639110996449230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesa Paty 72 g. caja x 4 uni",
@@ -690,7 +690,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/hamburguesa_paty_72_g_caja_x_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971636-170-170?v=639286172558830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesa Swift casera 2 u.",
@@ -699,7 +699,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/hamburguesa_swift_casera_2_u.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/844909-170-170?v=639110977646430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesa Paty clásico en caja 4 uni",
@@ -708,7 +708,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/hamburguesa_paty_clasico_en_caja_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971641-170-170?v=639286173509030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Hamburguesa de carne Unión ganadera 4 uni",
@@ -717,7 +717,7 @@
     "category": "hamburguesas",
     "image": "images/carrefour/hamburguesa_de_carne_union_ganadera_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845059-170-170?v=639110990767530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina de Trigo 000 Caserita x 1 kg",
@@ -726,7 +726,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_de_trigo_000_caserita_x_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892479-170-170?v=639173023868600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina de trigo Morixe 000 1 kg.",
@@ -735,7 +735,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_de_trigo_morixe_000_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892382-170-170?v=639172391650470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina de trigo 0000 Bulnez 1 kg.",
@@ -744,7 +744,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_de_trigo_0000_bulnez_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/604003-170-170?v=638701514078030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina leudante Bulnez 1 kg",
@@ -753,7 +753,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_leudante_bulnez_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/613526-170-170?v=638733454790500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina de trigo 0000 Chacabuco 1 kg.",
@@ -762,7 +762,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_de_trigo_0000_chacabuco_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892499-170-170?v=639173040607400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Avena instantanea Carrefour Classic pouch 300 g.",
@@ -771,7 +771,7 @@
     "category": "harinas",
     "image": "images/carrefour/avena_instantanea_carrefour_classic_pouch_300_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537542-170-170?v=638550047961900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina de trigo Pureza 0000 1 kg.",
@@ -780,7 +780,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_de_trigo_pureza_0000_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892396-170-170?v=639172398354670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina leudante Chacabuco 1 kg",
@@ -789,7 +789,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_leudante_chacabuco_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892505-170-170?v=639173043959800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina integral fina Chacabuco 1 kg.",
@@ -798,7 +798,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_integral_fina_chacabuco_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/893678-170-170?v=639174101621730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Harina leudante Pureza con vitamina D 1 kg.",
@@ -807,7 +807,7 @@
     "category": "harinas",
     "image": "images/carrefour/harina_leudante_pureza_con_vitamina_d_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/883251-170-170?v=639156620881030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Speed Zero en lata 250 ml",
@@ -816,7 +816,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_speed_zero_en_lata_250_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823653-170-170?v=639083182080900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Speed 250 ml",
@@ -825,7 +825,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_speed_250_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823115-170-170?v=639083181897270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Rockstar en botella 500 ml",
@@ -834,7 +834,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_rockstar_en_botella_500_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308980-170-170?v=638800940742200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Speed 473 ml",
@@ -843,7 +843,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_speed_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822753-170-170?v=639126406532200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Speed Zero Sugar 473 ml",
@@ -852,7 +852,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_speed_zero_sugar_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823490-170-170?v=639083182069570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Energizante tropical Speed lata 473 ml",
@@ -861,7 +861,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/energizante_tropical_speed_lata_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/948697-170-170?v=639275023982200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Red Bull 250 ml",
@@ -870,7 +870,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_red_bull_250_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823405-170-170?v=639083182066570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida Energizante Monster Mango Loco 473 ml",
@@ -879,7 +879,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_monster_mango_loco_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1020831-170-170?v=639340597788930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Monster green en lata 473 cc.",
@@ -888,7 +888,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_monster_green_en_lata_473_cc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010164-170-170?v=639325068959370000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Bebida energizante Monster Peachy Keen 473 ml",
@@ -897,7 +897,7 @@
     "category": "isotonicas",
     "image": "images/carrefour/bebida_energizante_monster_peachy_keen_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010169-170-170?v=639325069812130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en polvo Arcor de multifruta 15 grs",
@@ -906,7 +906,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_arcor_de_multifruta_15_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/817836-170-170?v=639082513555400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en polvo BC La Campagnola naranja dulce 7 g.",
@@ -915,7 +915,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_bc_la_campagnola_naranja_dulce_7_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823054-170-170?v=639083181881700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en polvo Tang naranja dulce 15 g",
@@ -924,7 +924,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_tang_naranja_dulce_15_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814728-170-170?v=639082503326500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en polvo Tang multifruta 15 g",
@@ -933,7 +933,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_tang_multifruta_15_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814748-170-170?v=639082503859700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en Polvo Clight Manzana Deliciosa 7 grs",
@@ -942,7 +942,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_clight_manzana_deliciosa_7_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814576-170-170?v=639082500178530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en Polvo Clight Naranja Dulce 7,5 grs",
@@ -951,7 +951,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_clight_naranja_dulce_7_5_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814695-170-170?v=639082500542170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en Polvo Clight Limonada 8 grs",
@@ -960,7 +960,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_clight_limonada_8_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/812033-170-170?v=639082499084870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en Polvo Clight Pomelo Rosado 8 grs",
@@ -969,7 +969,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_clight_pomelo_rosado_8_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814697-170-170?v=639082500710300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en Polvo Clight Limonada Arandanos 7,5 grs",
@@ -978,7 +978,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_clight_limonada_arandanos_7_5_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814881-170-170?v=639082506318170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jugo en Polvo Clight Limonada Maracuyá 7,5 grs",
@@ -987,7 +987,7 @@
     "category": "jugos",
     "image": "images/carrefour/jugo_en_polvo_clight_limonada_maracuya_7_5_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814724-170-170?v=639082502922730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche UAT parcialmente descremada Carrefour classic brik 1 lt.",
@@ -996,16 +996,7 @@
     "category": "leches",
     "image": "images/carrefour/leche_uat_parcialmente_descremada_carrefour_classic_brik_1_l.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386825-170-170?v=638318706171730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Leche parcialmente descremada UAT Carrefour classic tetra 1 lt.",
-    "price": 1568.7,
-    "market": "zenith",
-    "category": "leches",
-    "image": "images/carrefour/leche_parcialmente_descremada_uat_carrefour_classic_tetra_1.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834010-170-170?v=639102188081800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche ulta parcial descremada Carrefour classic sachet 1 lt.",
@@ -1014,7 +1005,16 @@
     "category": "leches",
     "image": "images/carrefour/leche_ulta_parcial_descremada_carrefour_classic_sachet_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834013-170-170?v=639102190226470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche ultra entera Carrefour classic sachet 1 lt.",
+    "price": 1776.6,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_ultra_entera_carrefour_classic_sachet_1_lt.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834050-170-170?v=639102197624870000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche liviana UAT clásica Bulnez 1 lt",
@@ -1023,7 +1023,7 @@
     "category": "leches",
     "image": "images/carrefour/leche_liviana_uat_clasica_bulnez_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/848481-170-170?v=639118640899000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche clásica UAT Bulnez 1 lt",
@@ -1032,7 +1032,25 @@
     "category": "leches",
     "image": "images/carrefour/leche_clasica_uat_bulnez_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/848338-170-170?v=639118639766500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche descremada uat Tregar brik 1 l.",
+    "price": 2100.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_descremada_uat_tregar_brik_1_l.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834104-170-170?v=639102218465530000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Leche entera larga vida Tregar 1 l.",
+    "price": 2100.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_entera_larga_vida_tregar_1_l.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834107-170-170?v=639102220563070000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche La Serenísima ultra entera multivit 3% sachet 1 lt",
@@ -1041,7 +1059,7 @@
     "category": "leches",
     "image": "images/carrefour/leche_la_serenisima_ultra_entera_multivit_3_sachet_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/636129-170-170?v=638780811503630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche La Serenísima ultra parc descremada multivit 1% sachet 1 lt",
@@ -1050,7 +1068,7 @@
     "category": "leches",
     "image": "images/carrefour/leche_la_serenisima_ultra_parc_descremada_multivit_1_sachet.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/636125-170-170?v=638780811046100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leche con proteina Las Tres Niñas Vida Activa 1 lt",
@@ -1059,25 +1077,7 @@
     "category": "leches",
     "image": "images/carrefour/leche_con_proteina_las_tres_ninas_vida_activa_1_lt.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/909558-170-170?v=639213577629670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Leche descremada uat Tregar brik 1 l.",
-    "price": 2800.0,
-    "market": "zenith",
-    "category": "leches",
-    "image": "images/carrefour/leche_descremada_uat_tregar_brik_1_l.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834104-170-170?v=639102218465530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Leche entera larga vida Tregar 1 l.",
-    "price": 2800.0,
-    "market": "zenith",
-    "category": "leches",
-    "image": "images/carrefour/leche_entera_larga_vida_tregar_1_l.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834107-170-170?v=639102220563070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañal Carrefour baby talle XXG hiperpack 26 uni",
@@ -1086,7 +1086,7 @@
     "category": "pañales",
     "image": "images/carrefour/panal_carrefour_baby_talle_xxg_hiperpack_26_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386983-170-170?v=638808374085270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañal Carrefour baby talle XG hiperpack 28 uni",
@@ -1095,7 +1095,7 @@
     "category": "pañales",
     "image": "images/carrefour/panal_carrefour_baby_talle_xg_hiperpack_28_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386547-170-170?v=638805046932000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañal Carrefour baby talle G hiperpack 32 uni",
@@ -1104,7 +1104,16 @@
     "category": "pañales",
     "image": "images/carrefour/panal_carrefour_baby_talle_g_hiperpack_32_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386647-170-170?v=638804261065530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Pañales Huggies Talle P Protect Plus 48 uni",
+    "price": 13415.35,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_huggies_talle_p_protect_plus_48_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/863966-170-170?v=639135136611800000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañales Huggies Talle M Protect Plus 44 uni",
@@ -1113,7 +1122,7 @@
     "category": "pañales",
     "image": "images/carrefour/panales_huggies_talle_m_protect_plus_44_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/863970-170-170?v=639135141561300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañales Huggies Talle XG Protect Plus 30 uni",
@@ -1122,7 +1131,7 @@
     "category": "pañales",
     "image": "images/carrefour/panales_huggies_talle_xg_protect_plus_30_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/863968-170-170?v=639135139120070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañales Babysec ultrasoft XXG 30 uni",
@@ -1131,7 +1140,7 @@
     "category": "pañales",
     "image": "images/carrefour/panales_babysec_ultrasoft_xxg_30_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862333-170-170?v=639130876958800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañal Huggies Flexi Comfort talle RN edición limitada 34 uni",
@@ -1140,7 +1149,7 @@
     "category": "pañales",
     "image": "images/carrefour/panal_huggies_flexi_comfort_talle_rn_edicion_limitada_34_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862409-170-170?v=639130888533830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañales talle XXG Huggies flexi comfort 30 uni",
@@ -1149,7 +1158,7 @@
     "category": "pañales",
     "image": "images/carrefour/panales_talle_xxg_huggies_flexi_comfort_30_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862422-170-170?v=639130889368070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pañales talle G Huggies flexi comfort 40 uni",
@@ -1158,34 +1167,25 @@
     "category": "pañales",
     "image": "images/carrefour/panales_talle_g_huggies_flexi_comfort_40_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862373-170-170?v=639130887259670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Pañales Talle XXXG Huggies Flexi Comfort 28 uni",
-    "price": 19000.0,
+    "name": "Cuarto trasero de pollo x kg",
+    "price": 4800.0,
     "market": "zenith",
-    "category": "pañales",
-    "image": "images/carrefour/panales_talle_xxxg_huggies_flexi_comfort_28_uni.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/929110-170-170?v=639244920464730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "category": "carnes",
+    "image": "images/carrefour/cuarto_trasero_de_pollo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934241-170-170?v=639251627858570000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Muslo de pollo x kg",
-    "price": 5290.0,
+    "price": 6500.0,
     "market": "zenith",
     "category": "carnes",
     "image": "images/carrefour/muslo_de_pollo_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934293-170-170?v=639251642591170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Patas de pollo x kg",
-    "price": 6190.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/patas_de_pollo_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934193-170-170?v=639251604657600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pechuga de pollo congelada x kg",
@@ -1194,52 +1194,61 @@
     "category": "carnes",
     "image": "images/carrefour/pechuga_de_pollo_congelada_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934629-170-170?v=639251651220430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Muslo El Mercado x kg",
-    "price": 8549.0,
+    "name": "Patas de pollo x kg",
+    "price": 6800.0,
     "market": "zenith",
     "category": "carnes",
-    "image": "images/carrefour/muslo_el_mercado_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900977-170-170?v=639191383742900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Cuarto trasero al vacio Que Rico x kg",
-    "price": 8799.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/cuarto_trasero_al_vacio_que_rico_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/901008-170-170?v=639191385829200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Muslo de pollo al vacio Que Rico x kg",
-    "price": 8949.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/muslo_de_pollo_al_vacio_que_rico_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900996-170-170?v=639191385064500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Supremas de pollo x kg",
-    "price": 8990.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/supremas_de_pollo_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934191-170-170?v=639251599004670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/carrefour/patas_de_pollo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934193-170-170?v=639251604657600000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cuarto Trasero El Mercado x kg",
-    "price": 8999.0,
+    "price": 10400.0,
     "market": "zenith",
     "category": "carnes",
     "image": "images/carrefour/cuarto_trasero_el_mercado_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900973-170-170?v=639191383502730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cuarto trasero al vacio Que Rico x kg",
+    "price": 10500.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/cuarto_trasero_al_vacio_que_rico_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/901008-170-170?v=639191385829200000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Muslo El Mercado x kg",
+    "price": 10700.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/muslo_el_mercado_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900977-170-170?v=639191383742900000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Supremas de pollo x kg",
+    "price": 11200.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/supremas_de_pollo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934191-170-170?v=639251599004670000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Muslo de pollo al vacio Que Rico x kg",
+    "price": 11200.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/muslo_de_pollo_al_vacio_que_rico_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900996-170-170?v=639191385064500000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pata de pollo El Mercado x kg",
@@ -1248,16 +1257,7 @@
     "category": "carnes",
     "image": "images/carrefour/pata_de_pollo_el_mercado_x_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900980-170-170?v=639191383996530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Pata de pollo al vacio Que Rico x kg",
-    "price": 11500.0,
-    "market": "zenith",
-    "category": "carnes",
-    "image": "images/carrefour/pata_de_pollo_al_vacio_que_rico_x_kg.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/900992-170-170?v=639191384815930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "La Paulina queso crema tracidional 290 grs",
@@ -1266,7 +1266,16 @@
     "category": "fiambres",
     "image": "images/carrefour/la_paulina_queso_crema_tracidional_290_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/758442-170-170?v=638981395754070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Queso rallado Tregar 120 g",
+    "price": 4095.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/queso_rallado_tregar_120_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843693-170-170?v=639110778714530000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso rallado Carrefour Classic 120 grs",
@@ -1275,7 +1284,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_rallado_carrefour_classic_120_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/854885-170-170?v=639123898236230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso La Serenísima cremón light pote 280 g.",
@@ -1284,7 +1293,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_la_serenisima_cremon_light_pote_280_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834021-170-170?v=639102192018130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso untable Finlandia light pote 290 g.",
@@ -1293,7 +1302,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_untable_finlandia_light_pote_290_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/670036-170-170?v=638851576258870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso untable Finlandia pote 290 g.",
@@ -1302,7 +1311,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_untable_finlandia_pote_290_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/670034-170-170?v=638851576034630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso blanco Tregar light 290 g.",
@@ -1311,7 +1320,16 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_blanco_tregar_light_290_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834063-170-170?v=639102208613870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Queso tybo Bulnez feteados 150 grs",
+    "price": 5090.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/queso_tybo_bulnez_feteados_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834193-170-170?v=639102309573070000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso crema Casancrem clásico 290 grs",
@@ -1320,16 +1338,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_crema_casancrem_clasico_290_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/844649-170-170?v=639110766816770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Queso rallado Tregar 120 g",
-    "price": 6300.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/queso_rallado_tregar_120_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843693-170-170?v=639110778714530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "La Paulina queso reggianito rallado 150 grs",
@@ -1338,16 +1347,7 @@
     "category": "fiambres",
     "image": "images/carrefour/la_paulina_queso_reggianito_rallado_150_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/758433-170-170?v=638981384051630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Queso rallado La Serenísima reggianito flow pack 175 g",
-    "price": 8700.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/queso_rallado_la_serenisima_reggianito_flow_pack_175_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834071-170-170?v=639102209997800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Mani pelado salado Carrefour Classic 115 g.",
@@ -1356,7 +1356,7 @@
     "category": "snacks",
     "image": "images/carrefour/mani_pelado_salado_carrefour_classic_115_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386928-170-170?v=638872527849500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Palitos salados Carrefour Classic 115 g.",
@@ -1365,7 +1365,7 @@
     "category": "snacks",
     "image": "images/carrefour/palitos_salados_carrefour_classic_115_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386967-170-170?v=638872527703600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas snacks Saladix sabor pizza 100 grs",
@@ -1374,7 +1374,7 @@
     "category": "snacks",
     "image": "images/carrefour/galletitas_snacks_saladix_sabor_pizza_100_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/319020-170-170?v=639130007630500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Palitos salados Krachitos 110 g.",
@@ -1383,7 +1383,7 @@
     "category": "snacks",
     "image": "images/carrefour/palitos_salados_krachitos_110_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/904447-170-170?v=639199030853970000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas crackers Kesitas 125 g.",
@@ -1392,7 +1392,7 @@
     "category": "snacks",
     "image": "images/carrefour/galletitas_crackers_kesitas_125_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/318979-170-170?v=638181155097700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Galletitas crackers Rex original 125 g.",
@@ -1401,7 +1401,7 @@
     "category": "snacks",
     "image": "images/carrefour/galletitas_crackers_rex_original_125_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/318909-170-170?v=638920143656270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Palitos de maíz sabor queso Carrefour Classic 145 g.",
@@ -1410,7 +1410,7 @@
     "category": "snacks",
     "image": "images/carrefour/palitos_de_maiz_sabor_queso_carrefour_classic_145_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386599-170-170?v=638872527552570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papas fritas Carrefour classic crema y cebolla 140 g.",
@@ -1419,7 +1419,7 @@
     "category": "snacks",
     "image": "images/carrefour/papas_fritas_carrefour_classic_crema_y_cebolla_140_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386521-170-170?v=638872485877830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papas fritas Carrefour Classic 140 g.",
@@ -1428,7 +1428,7 @@
     "category": "snacks",
     "image": "images/carrefour/papas_fritas_carrefour_classic_140_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887429-170-170?v=639235206228330000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papas fritas Carrefour Classic corte tradicional 150 g.",
@@ -1437,7 +1437,7 @@
     "category": "snacks",
     "image": "images/carrefour/papas_fritas_carrefour_classic_corte_tradicional_150_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887427-170-170?v=639235205953230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur firme La Serenísima entero sabor vainilla 120 grs",
@@ -1446,7 +1446,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_firme_la_serenisima_entero_sabor_vainilla_120_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849317-170-170?v=639119604531100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur natural La Serenísima cremoso 120 grs",
@@ -1455,7 +1455,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_natural_la_serenisima_cremoso_120_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/996276-170-170?v=639307857422730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur cremoso La Serenísima descremado sabor vainilla 120 grs",
@@ -1464,7 +1464,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_cremoso_la_serenisima_descremado_sabor_vainilla_120_gr.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849305-170-170?v=639119595659930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur griego Yogurísimo sabor vainilla 140 grs",
@@ -1473,7 +1473,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_griego_yogurisimo_sabor_vainilla_140_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834043-170-170?v=639102196766400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur griego Yogurísimo sabor frutilla 140 grs",
@@ -1482,7 +1482,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_griego_yogurisimo_sabor_frutilla_140_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834064-170-170?v=639102209151830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur griego natural Yogurísimo sin endulzar 190 grs",
@@ -1491,7 +1491,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_griego_natural_yogurisimo_sin_endulzar_190_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834014-170-170?v=639102190831630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur bebible entero Carrefour Classic sabor frutilla 900 ml",
@@ -1500,7 +1500,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_bebible_entero_carrefour_classic_sabor_frutilla_900_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834115-170-170?v=639102224783700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur griego natural Yogurísimo sin endulzar 300 grs",
@@ -1509,7 +1509,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_griego_natural_yogurisimo_sin_endulzar_300_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/974149-170-170?v=639287868778000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur griego natural Yogurísimo endulzado 300 grs",
@@ -1518,7 +1518,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_griego_natural_yogurisimo_endulzado_300_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/974150-170-170?v=639287869073730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Yogur batido Ser PRO+ 15 g de proteínas sabor natural 175 grs",
@@ -1527,7 +1527,7 @@
     "category": "leches",
     "image": "images/carrefour/yogur_batido_ser_pro_15_g_de_proteinas_sabor_natural_175_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/978368-170-170?v=639289635357500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Almohaditas rellenas sabor frutilla Bulnez 50 grs",
@@ -1536,7 +1536,7 @@
     "category": "cereales",
     "image": "images/carrefour/almohaditas_rellenas_sabor_frutilla_bulnez_50_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/873486-170-170?v=639143720455270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos de maiz Granix 160 g.",
@@ -1545,7 +1545,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_de_maiz_granix_160_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945606-170-170?v=639270789902130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Aritos de cereal frutado Granix bolsa 130 g.",
@@ -1554,7 +1554,7 @@
     "category": "cereales",
     "image": "images/carrefour/aritos_de_cereal_frutado_granix_bolsa_130_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945718-170-170?v=639270815383230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos de maíz azucarados Skarchitos 240 g.",
@@ -1563,7 +1563,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_de_maiz_azucarados_skarchitos_240_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945600-170-170?v=639270785824700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos de maiz Carrefour Classic 400 g.",
@@ -1572,7 +1572,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_de_maiz_carrefour_classic_400_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945786-170-170?v=639271466617100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos azúcarados Carrefour Classic 400 g.",
@@ -1581,7 +1581,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_azucarados_carrefour_classic_400_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945787-170-170?v=639271466754030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cereales frutal Arcor formis 145 g.",
@@ -1590,7 +1590,7 @@
     "category": "cereales",
     "image": "images/carrefour/cereales_frutal_arcor_formis_145_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945775-170-170?v=639271464334100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos de cereal Zucaritas de chocolate 240 g.",
@@ -1599,7 +1599,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_de_cereal_zucaritas_de_chocolate_240_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945751-170-170?v=639271456330400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos de maíz Granix 400 g.",
@@ -1608,7 +1608,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_de_maiz_granix_400_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945602-170-170?v=639270789285200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Copos de maíz azucarados Skarchitos 500 g.",
@@ -1617,7 +1617,7 @@
     "category": "cereales",
     "image": "images/carrefour/copos_de_maiz_azucarados_skarchitos_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945619-170-170?v=639270793304170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Félix 85 g. sensasiones de salmón en salsa",
@@ -1626,7 +1626,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_felix_85_g_sensasiones_de_salmon_e.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/161775-170-170?v=637467659237830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Félix 85 g. sensasiones de pescado blanco en salsa",
@@ -1635,7 +1635,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_felix_85_g_sensasiones_de_pescado.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/161779-170-170?v=637467659254570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Whiskas 85 g. salmón",
@@ -1644,7 +1644,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_salmon.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273956-170-170?v=639122880258270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Whiskas 85 g. pollo",
@@ -1653,7 +1653,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_pollo.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274059-170-170?v=639122880831670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Whiskas 85 g. carne",
@@ -1662,7 +1662,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_carne.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273955-170-170?v=639122880377670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Whiskas 85 g. pavo",
@@ -1671,7 +1671,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_pavo.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274046-170-170?v=639122883615270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Whiskas 85 g. sardina",
@@ -1680,7 +1680,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_sardina.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274182-170-170?v=639122881483730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Cat Chow 85 g. pollo",
@@ -1689,7 +1689,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_cat_chow_85_g_pollo.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934965-170-170?v=639251696744200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para gato Cat Chow castrados 85 g. pescado",
@@ -1698,7 +1698,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_humedo_para_gato_cat_chow_castrados_85_g_pescado.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934977-170-170?v=639251697705100000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento seco para gato Sabrositos mix p/v/c 1 kg.",
@@ -1707,7 +1707,7 @@
     "category": "gatos",
     "image": "images/carrefour/alimento_seco_para_gato_sabrositos_mix_p_v_c_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/828345-170-170?v=639090090791730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para perro Carrefour 100 g. adultos carne",
@@ -1716,7 +1716,7 @@
     "category": "perros",
     "image": "images/carrefour/alimento_humedo_para_perro_carrefour_100_g_adultos_carne.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273949-170-170?v=639101475308130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para perro Pedigree 100 g. adultos carne",
@@ -1725,7 +1725,7 @@
     "category": "perros",
     "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_carne.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273967-170-170?v=639122880150570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para perro Pedigree 100 g. adultos pequeños carne",
@@ -1734,7 +1734,7 @@
     "category": "perros",
     "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_pequenos_c.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274113-170-170?v=639122880483930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para perro Pedigree 100 g. adultos pequeños pollo",
@@ -1743,7 +1743,7 @@
     "category": "perros",
     "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_pequenos_p.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274217-170-170?v=639122881609000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para perro Pedigree 100 g. adultos pollo",
@@ -1752,7 +1752,7 @@
     "category": "perros",
     "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_pollo.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/256070-170-170?v=639122880586970000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Alimento húmedo para perro Pedigree 100 g. mayores 7 años carne",
@@ -1761,7 +1761,7 @@
     "category": "perros",
     "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_mayores_7_anos_car.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274050-170-170?v=639122884499500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Snack para perros Pedigree Biscrok 100 g.",
@@ -1770,7 +1770,7 @@
     "category": "perros",
     "image": "images/carrefour/snack_para_perros_pedigree_biscrok_100_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274929-170-170?v=638119715408930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Snack para perros Pedigree Rodeo 4 u. carne",
@@ -1779,7 +1779,7 @@
     "category": "perros",
     "image": "images/carrefour/snack_para_perros_pedigree_rodeo_4_u_carne.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274930-170-170?v=638119716688900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Snack para perros Pedigree Dentastix 7 u. razas medianas",
@@ -1788,16 +1788,16 @@
     "category": "perros",
     "image": "images/carrefour/snack_para_perros_pedigree_dentastix_7_u_razas_medianas.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/161336-170-170?v=637467657194300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Alimento seco para perro Pedigree 3 kg. adultos pequeños",
-    "price": 13000.0,
+    "name": "Alimento seco para perro Pedigree 1.5 kg. adultos pequeños",
+    "price": 6700.0,
     "market": "zenith",
     "category": "perros",
-    "image": "images/carrefour/alimento_seco_para_perro_pedigree_3_kg_adultos_pequenos.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/256210-170-170?v=639122880949530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/carrefour/alimento_seco_para_perro_pedigree_1_5_kg_adultos_pequenos.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/256154-170-170?v=639122880696830000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal fina Dos Estrellas 500 g.",
@@ -1806,7 +1806,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_fina_dos_estrellas_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896816-170-170?v=639184489254130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal fina Bulnez en bolsa 500 g.",
@@ -1815,7 +1815,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_fina_bulnez_en_bolsa_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537927-170-170?v=638551138759800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal fina Dos Anclas caja 500 g.",
@@ -1824,7 +1824,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_fina_dos_anclas_caja_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896775-170-170?v=639184465585000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal gruesa Dos Anclas paquete 500 grs",
@@ -1833,7 +1833,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_gruesa_dos_anclas_paquete_500_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/918393-170-170?v=639231953501070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal entrefina Bulnez en bolsa 1 kg.",
@@ -1842,7 +1842,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_entrefina_bulnez_en_bolsa_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537928-170-170?v=638551139067800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal fina Dos Anclas en paquete 500 grs",
@@ -1851,7 +1851,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_fina_dos_anclas_en_paquete_500_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896829-170-170?v=639184491517470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal gruesa Dos Estrellas 1 kg.",
@@ -1860,7 +1860,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_gruesa_dos_estrellas_1_kg.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896815-170-170?v=639184489103730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal gruesa Celusal 500 g.",
@@ -1869,7 +1869,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_gruesa_celusal_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896838-170-170?v=639184495089530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal fina Celusal paquete 500 g.",
@@ -1878,7 +1878,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_fina_celusal_paquete_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896776-170-170?v=639184470999800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Sal fina Celusal caja 500 g.",
@@ -1887,25 +1887,7 @@
     "category": "sal",
     "image": "images/carrefour/sal_fina_celusal_caja_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896786-170-170?v=639184478592900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Jamón cocido feteado Bulnez 150 grs",
-    "price": 2590.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/jamon_cocido_feteado_bulnez_150_grs.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834054-170-170?v=639102204398870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Paleta de cerdo feteado Bulnez 150 grs",
-    "price": 2690.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/paleta_de_cerdo_feteado_bulnez_150_grs.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/882039-170-170?v=639155003530930000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Leberwurst Paladini 250 g.",
@@ -1914,16 +1896,16 @@
     "category": "fiambres",
     "image": "images/carrefour/leberwurst_paladini_250_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843491-170-170?v=639106714908830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Jamón cocido Lario feteado 150 g.",
-    "price": 3520.0,
+    "name": "Paleta de cerdo feteado Bulnez 150 grs",
+    "price": 3140.0,
     "market": "zenith",
     "category": "fiambres",
-    "image": "images/carrefour/jamon_cocido_lario_feteado_150_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843568-170-170?v=639106725221200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/carrefour/paleta_de_cerdo_feteado_bulnez_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/882039-170-170?v=639155003530930000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Lomo de cerdo feteado Bocatti horneado 70 g.",
@@ -1932,25 +1914,16 @@
     "category": "fiambres",
     "image": "images/carrefour/lomo_de_cerdo_feteado_bocatti_horneado_70_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887497-170-170?v=639161724646330000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Jamón cocido Cagnoli 120 grs",
-    "price": 4290.0,
+    "name": "Jamón cocido feteado Bulnez 150 grs",
+    "price": 3700.0,
     "market": "zenith",
     "category": "fiambres",
-    "image": "images/carrefour/jamon_cocido_cagnoli_120_grs.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834401-170-170?v=639102397886800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Salame tipo milán Lario picado fino feteado 150 g.",
-    "price": 4540.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/salame_tipo_milan_lario_picado_fino_feteado_150_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843563-170-170?v=639106724665700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/carrefour/jamon_cocido_feteado_bulnez_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834054-170-170?v=639102204398870000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Lomo de cerdo feteado Paladini 120 g.",
@@ -1959,7 +1932,16 @@
     "category": "fiambres",
     "image": "images/carrefour/lomo_de_cerdo_feteado_paladini_120_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843505-170-170?v=639106716725470000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Jamón cocido Lario feteado 150 g.",
+    "price": 5239.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_lario_feteado_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843568-170-170?v=639106725221200000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Jamón cocido Puente de Ronda 200 grs",
@@ -1968,16 +1950,34 @@
     "category": "fiambres",
     "image": "images/carrefour/jamon_cocido_puente_de_ronda_200_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/937129-170-170?v=639253539426630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Jamón cocido feteado Paladini 200 g.",
-    "price": 5999.0,
+    "name": "Jamón cocido Paladini 150 g.",
+    "price": 6005.0,
     "market": "zenith",
     "category": "fiambres",
-    "image": "images/carrefour/jamon_cocido_feteado_paladini_200_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843498-170-170?v=639106715761500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/carrefour/jamon_cocido_paladini_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843507-170-170?v=639106716949570000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Jamón cocido Cagnoli 120 grs",
+    "price": 6015.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_cagnoli_120_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834401-170-170?v=639102397886800000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Jamón cocido natural feteado Bocatti 130 g.",
+    "price": 6789.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_natural_feteado_bocatti_130_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/887498-170-170?v=639161725292800000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico Higienol Fresh hoja simple 30 mts 4 uni",
@@ -1986,7 +1986,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_higienol_fresh_hoja_simple_30_mts_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971329-170-170?v=639283778859270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico hoja simple Carrefour Essential 4 x 30 mts",
@@ -1995,7 +1995,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_hoja_simple_carrefour_essential_4_x_30_mts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/599022-170-170?v=638685086369070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico hoja simple Elegante 4 x 30 m.",
@@ -2004,7 +2004,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_hoja_simple_elegante_4_x_30_m.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/420259-170-170?v=638362625874330000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico doble hoja Higienol plus x4 30 mts",
@@ -2013,7 +2013,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_doble_hoja_higienol_plus_x4_30_mts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971334-170-170?v=639283779612300000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico doble hoja Carrefour Essential 4 x 30 mts",
@@ -2022,7 +2022,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_doble_hoja_carrefour_essential_4_x_30_mts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/599025-170-170?v=638685087277870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico hoja simple Carrefour Essential x4 80 mts.",
@@ -2031,7 +2031,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_hoja_simple_carrefour_essential_x4_80_mts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537492-170-170?v=638549454512000000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico doble hoja Elegante 4 x 30 m.",
@@ -2040,7 +2040,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_doble_hoja_elegante_4_x_30_m.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/913204-170-170?v=639221425818900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico Higienol Premium doble hoja 30 mts 4 uni",
@@ -2049,7 +2049,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_higienol_premium_doble_hoja_30_mts_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971336-170-170?v=639283779886670000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico Elite Ultra Suave doble hoja 30 mts 4 uni",
@@ -2058,7 +2058,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_elite_ultra_suave_doble_hoja_30_mts_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971325-170-170?v=639283772953070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Papel higiénico Higienol Max hoja simple 80 mts 4 uni",
@@ -2067,7 +2067,7 @@
     "category": "papeles",
     "image": "images/carrefour/papel_higienico_higienol_max_hoja_simple_80_mts_4_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971326-170-170?v=639283773115730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador concentrado multiuso Multimax floral rinde 5 lts",
@@ -2076,7 +2076,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_concentrado_multiuso_multimax_floral_rinde_5_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970534-170-170?v=639282800961770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador Vidrios y Multiuso Cif Expert Doypack 450 ml",
@@ -2085,7 +2085,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_vidrios_y_multiuso_cif_expert_doypack_450_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/928490-170-170?v=639244002522630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador multiuso Multimax para diluir lavanda (rinde 5 litros) 150 ml.",
@@ -2094,7 +2094,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_multiuso_multimax_para_diluir_lavanda_rinde_5_litr.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970341-170-170?v=639282784003400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador multiuso Multimax para diluir marina (rinde 5 litros) 150 ml.",
@@ -2103,7 +2103,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_multiuso_multimax_para_diluir_marina_rinde_5_litro.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970428-170-170?v=639282784419030000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador líquido aromatizante Poett frescura de lavanda 900 ml.",
@@ -2112,7 +2112,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_liquido_aromatizante_poett_frescura_de_lavanda_900.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/266379-170-170?v=638055169488200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador líquido aromatizante Poett flores de primavera 900 ml.",
@@ -2121,7 +2121,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_liquido_aromatizante_poett_flores_de_primavera_900.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970432-170-170?v=639282785657270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador Vidrios y Mulitiuso Cif Expert Doypack 900 ml",
@@ -2130,7 +2130,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_vidrios_y_mulitiuso_cif_expert_doypack_900_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/922051-170-170?v=639238750706430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Lustramuebles en aerosol Carrefour Expert 340 ml",
@@ -2139,7 +2139,7 @@
     "category": "limpieza",
     "image": "images/carrefour/lustramuebles_en_aerosol_carrefour_expert_340_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/740943-170-170?v=638961492858770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador líquido aromatizante Poett frescura de lavanda 1.8 lts.",
@@ -2148,7 +2148,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_liquido_aromatizante_poett_frescura_de_lavanda_1_8.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/266383-170-170?v=638055173433830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Limpiador líquido aromatizante Poett alegra tu día 1.8 lts.",
@@ -2157,16 +2157,7 @@
     "category": "limpieza",
     "image": "images/carrefour/limpiador_liquido_aromatizante_poett_alegra_tu_dia_1_8_lts.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/267822-170-170?v=638072250821830000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Coffe Mate original 170 grs",
-    "price": 3250.0,
-    "market": "zenith",
-    "category": "cafes",
-    "image": "images/carrefour/coffe_mate_original_170_grs.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/943792-170-170?v=639268239429730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Nescafé Dolca Suave Doypack 100 grs",
@@ -2175,7 +2166,16 @@
     "category": "cafes",
     "image": "images/carrefour/nescafe_dolca_suave_doypack_100_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/947153-170-170?v=639271741913700000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Café en saquitos Cabrales caja x 18 uni",
+    "price": 6379.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/cafe_en_saquitos_cabrales_caja_x_18_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/943732-170-170?v=639268219711270000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Nescafé Tradición Doypack 100 grs",
@@ -2184,7 +2184,7 @@
     "category": "cafes",
     "image": "images/carrefour/nescafe_tradicion_doypack_100_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849529-170-170?v=639119674572970000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café instantáneo Dolca Origenes dp 160 grs",
@@ -2193,7 +2193,7 @@
     "category": "cafes",
     "image": "images/carrefour/cafe_instantaneo_dolca_origenes_dp_160_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896564-170-170?v=639184293337400000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Nescafé Dolca Suave 160 grs",
@@ -2202,7 +2202,7 @@
     "category": "cafes",
     "image": "images/carrefour/nescafe_dolca_suave_160_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/941310-170-170?v=639263097853270000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Infusion a base de café Arlistan pet 170 g.",
@@ -2211,7 +2211,7 @@
     "category": "cafes",
     "image": "images/carrefour/infusion_a_base_de_cafe_arlistan_pet_170_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914086-170-170?v=639222248924730000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café tostado molido Morenita 250 grs",
@@ -2220,7 +2220,7 @@
     "category": "cafes",
     "image": "images/carrefour/cafe_tostado_molido_morenita_250_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/628765-170-170?v=638762040075600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Nescafé Dolca Original Frasco 170 grs",
@@ -2229,7 +2229,7 @@
     "category": "cafes",
     "image": "images/carrefour/nescafe_dolca_original_frasco_170_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849498-170-170?v=639119666148630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Café molido clásico la Morenita bolsa 500 g.",
@@ -2238,7 +2238,7 @@
     "category": "cafes",
     "image": "images/carrefour/cafe_molido_clasico_la_morenita_bolsa_500_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/943836-170-170?v=639268266807500000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Nescafé Tostado y Molido Puro 190 grs",
@@ -2247,7 +2247,7 @@
     "category": "cafes",
     "image": "images/carrefour/nescafe_tostado_y_molido_puro_190_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849518-170-170?v=639119672368170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Ajo en polvo Pergola 25 g. sin TACC",
@@ -2256,7 +2256,7 @@
     "category": "all",
     "image": "images/carrefour/ajo_en_polvo_pergola_25_g_sin_tacc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/899505-170-170?v=639186947314230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2268,7 +2268,7 @@
     "category": "all",
     "image": "images/carrefour/galletas_de_arroz_crisppino_queso_y_cibulette_50_g_sin_tacc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939600-170-170?v=639258570419200000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2280,7 +2280,7 @@
     "category": "all",
     "image": "images/carrefour/galletita_de_arroz_crisppino_oliva_y_hierbas_50_g_sin_tacc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939601-170-170?v=639258570569800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2292,7 +2292,7 @@
     "category": "all",
     "image": "images/carrefour/tostadas_de_arroz_carrefour_classic_aireadas_sin_tacc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/394824-170-170?v=638872480705370000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2304,7 +2304,7 @@
     "category": "all",
     "image": "images/carrefour/te_clasico_en_saquitos_carrefour_classic_sin_tacc_50_uni.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/599007-170-170?v=638685057358230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2316,7 +2316,7 @@
     "category": "all",
     "image": "images/carrefour/postre_carrefour_a_base_de_pasta_de_mani_barra_sin_tacc_200.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/916324-170-170?v=639228269625430000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2328,7 +2328,7 @@
     "category": "all",
     "image": "images/carrefour/mate_cocido_en_saquitos_carrefour_classic_sin_tacc_x_50_un.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/603886-170-170?v=638700652575570000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2340,7 +2340,7 @@
     "category": "all",
     "image": "images/carrefour/polvo_para_hornear_pergola_50_g_sin_tacc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/903903-170-170?v=639198136143170000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2352,7 +2352,7 @@
     "category": "all",
     "image": "images/carrefour/cerveza_light_michelob_ultra_473_ml.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/860526-170-170?v=639128905055900000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]
@@ -2364,7 +2364,7 @@
     "category": "all",
     "image": "images/carrefour/tostaditas_de_arroz_crackines_120_g_sin_tacc.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939605-170-170?v=639258571163600000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31",
+    "scraped_at": "2027-01-01",
     "tags": [
       "sintacc"
     ]

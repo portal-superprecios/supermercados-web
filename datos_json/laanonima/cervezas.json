@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Cerveza Brahma Chopp Lata 473cc x1",
+    "price": 2000.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_brahma_chopp_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24917.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza con Limon Pack Brahma x 473 cc.",
+    "price": 2000.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_con_limon_pack_brahma_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000042000/42547.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Quilmes Hinchada Lata 473cc x1",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_quilmes_hinchada_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24916.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Heineken Lata x 473 cc.",
+    "price": 2800.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_heineken_lata_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3508.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Schneider Lata x 473 cc.",
+    "price": 2850.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_schneider_lata_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3779.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Lata Rubia Andes x 473 cc.",
+    "price": 2950.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_lata_rubia_andes_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13481.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Stella Artois Noire Lata 473cc x1",
+    "price": 2990.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_stella_artois_noire_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000011000/11647.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Lager Lata Amstel x 473 cc.",
+    "price": 3000.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_lager_lata_amstel_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13183.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Quilmes Stout Lata 473cc x1",
+    "price": 3050.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_quilmes_stout_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5426.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Quilmes IPA Lata 473cc x1",
+    "price": 3050.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_quilmes_ipa_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25640.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "name": "Cuarto Trasero Congelado Iqf San Sebastian (Kg)",
+    "price": 3550.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Pollo Congelado San Sebastian (Kg)",
+    "price": 3890.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Pollo Fresco La Anónima (Kg)",
+    "price": 4590.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_fresco_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2330.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Muslo Congelado Iqf San Sebastian (Kg)",
+    "price": 6100.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Suprema Congelada Iqf San Sebastian (Kg)",
+    "price": 9300.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Milanesas de Pechuga de Pollo La Anónima (Kg)",
+    "price": 12390.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/milanesas_de_pechuga_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1389.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Arrolladito de Pollo Congelado Pollolin (Kg)",
+    "price": 21990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/arrolladito_de_pollo_congelado_pollolin_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1320.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

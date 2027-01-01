@@ -6,7 +6,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_quilmes_bajocero_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373209-230-230?v=639021097284000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Schneider Remix Limón 473 Ml",
@@ -15,7 +15,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_schneider_remix_limon_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/398655-230-230?v=639306912640170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Michelob Ultra Bajas Calorías 473 Ml",
@@ -24,7 +24,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_michelob_ultra_bajas_calorias_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/308082-230-230?v=639009870207700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Quilmes Sin Alcohol 473 Ml",
@@ -33,7 +33,16 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_quilmes_sin_alcohol_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222431-230-230?v=639009943956470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Cerveza Rubia Heineken Sin Alcohol 473 Cc",
+    "price": 2299.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_heineken_sin_alcohol_473_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353493-230-230?v=638823362864430000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Stella Artois Sin Alcohol 473 Ml",
@@ -42,16 +51,16 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_stella_artois_sin_alcohol_473_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322836-230-230?v=639009871060130000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Cerveza Rubia Stella Artois Pura Malta 473ml",
-    "price": 2573.4,
+    "name": "Cerveza Rubia Andes Origen Ipa Lata 473ml",
+    "price": 2624.3,
     "market": "terra",
     "category": "cervezas",
-    "image": "images/changomas/cerveza_rubia_stella_artois_pura_malta_473ml.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/219798-230-230?v=639250687199670000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/cerveza_rubia_andes_origen_ipa_lata_473ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371724-230-230?v=639009768501930000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Schneider 710 Ml",
@@ -60,7 +69,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_schneider_710_ml.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222309-230-230?v=638929356198030000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Lata Stout Quilmes 473 Cc",
@@ -69,16 +78,7 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_lata_stout_quilmes_473_cc.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371726-230-230?v=639009768623330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Cerveza Clásica Quilmes 473ml",
-    "price": 2799.0,
-    "market": "terra",
-    "category": "cervezas",
-    "image": "images/changomas/cerveza_clasica_quilmes_473ml.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371835-230-230?v=639009944052830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Cerveza Rubia Quilmes 1890 Retornable 1 L",
@@ -87,6 +87,6 @@
     "category": "cervezas",
     "image": "images/changomas/cerveza_rubia_quilmes_1890_retornable_1_l.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/343061-230-230?v=638702267185470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   }
 ]

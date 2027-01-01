@@ -6,7 +6,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_largo_fino_lucchetti_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302291-230-230?v=638316093744370000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Parboil Gallo Oro Selección 500 G",
@@ -15,7 +15,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_parboil_gallo_oro_seleccion_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313922-230-230?v=638416533797070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Gallo Integral 500 G",
@@ -24,16 +24,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_gallo_integral_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313926-230-230?v=638416533814470000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Arroz Parboil Dos Hermanos Non Gmo 500gr",
-    "price": 1459.0,
-    "market": "terra",
-    "category": "arroz",
-    "image": "images/changomas/arroz_parboil_dos_hermanos_non_gmo_500gr.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/211401-230-230?v=637853214548070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Lucchetti Parboil 500 G",
@@ -42,7 +33,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_lucchetti_parboil_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304407-230-230?v=638337801742600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Blanco Largo Fino Molinos Ala 1 Kg",
@@ -51,7 +42,16 @@
     "category": "arroz",
     "image": "images/changomas/arroz_blanco_largo_fino_molinos_ala_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235317-230-230?v=637860986983070000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Arroz Cañuelas Grano Largo 1 Kg",
+    "price": 1671.75,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_canuelas_grano_largo_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325037-230-230?v=638527017906300000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Check Largo Fino 1 Kg",
@@ -60,16 +60,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_check_largo_fino_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/324167-230-230?v=639293949832600000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Arroz Largo Fino Dos Hermanos 1 Kg",
-    "price": 1784.15,
-    "market": "terra",
-    "category": "arroz",
-    "image": "images/changomas/arroz_largo_fino_dos_hermanos_1_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/225426-230-230?v=637855396563700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Gallo Doble Carolina 500 G",
@@ -78,7 +69,7 @@
     "category": "arroz",
     "image": "images/changomas/arroz_gallo_doble_carolina_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302053-230-230?v=638315121711500000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Arroz Dos Hermanos Doble Carolina 500 G",
@@ -87,6 +78,15 @@
     "category": "arroz",
     "image": "images/changomas/arroz_dos_hermanos_doble_carolina_500_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/211400-230-230?v=637853214546170000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Arroz Largo Fino Dos Hermanos 1 Kg",
+    "price": 2099.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_largo_fino_dos_hermanos_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/225426-230-230?v=637855396563700000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   }
 ]

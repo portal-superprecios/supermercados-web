@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "name": "Amargo Blanco Tres Torres Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_blanco_tres_torres_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/535.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Amargo Pomelo Rosado Tres Torres x 1,5 Lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_pomelo_rosado_tres_torres_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000016000/16649.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Amargo Tres Torres Limón Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_tres_torres_limon_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1710.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Gaseosa Naranja Lata Mirinda x 354 cc.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/gaseosa_naranja_lata_mirinda_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3359.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Amargo Pomelo Rosado La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_pomelo_rosado_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29699.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Amargo Cordillerano La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_cordillerano_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29697.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Fernet con Pomelo 1882 x 473 cc.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/fernet_con_pomelo_1882_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000031000/31388.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Fernet con Cola 1882 x 473 cc.",
+    "price": 2650.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/fernet_con_cola_1882_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5580.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Pronto Bitt x 473 cc.",
+    "price": 2950.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/pronto_bitt_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5674.jpg",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Pronto Shake Lata x 473 cc.",
+    "price": 2950.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/pronto_shake_lata_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1366.jpg",
+    "scraped_at": "2027-01-01"
+  }
+]

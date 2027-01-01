@@ -6,7 +6,16 @@
     "category": "fiambres",
     "image": "images/carrefour/la_paulina_queso_crema_tracidional_290_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/758442-170-170?v=638981395754070000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Queso rallado Tregar 120 g",
+    "price": 4095.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/queso_rallado_tregar_120_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843693-170-170?v=639110778714530000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso rallado Carrefour Classic 120 grs",
@@ -15,7 +24,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_rallado_carrefour_classic_120_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/854885-170-170?v=639123898236230000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso La Serenísima cremón light pote 280 g.",
@@ -24,7 +33,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_la_serenisima_cremon_light_pote_280_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834021-170-170?v=639102192018130000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso untable Finlandia light pote 290 g.",
@@ -33,7 +42,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_untable_finlandia_light_pote_290_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/670036-170-170?v=638851576258870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso untable Finlandia pote 290 g.",
@@ -42,7 +51,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_untable_finlandia_pote_290_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/670034-170-170?v=638851576034630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso blanco Tregar light 290 g.",
@@ -51,7 +60,16 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_blanco_tregar_light_290_g.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834063-170-170?v=639102208613870000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Queso tybo Bulnez feteados 150 grs",
+    "price": 5090.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/queso_tybo_bulnez_feteados_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834193-170-170?v=639102309573070000&width=170&height=170&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Queso crema Casancrem clásico 290 grs",
@@ -60,16 +78,7 @@
     "category": "fiambres",
     "image": "images/carrefour/queso_crema_casancrem_clasico_290_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/844649-170-170?v=639110766816770000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Queso rallado Tregar 120 g",
-    "price": 6300.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/queso_rallado_tregar_120_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843693-170-170?v=639110778714530000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "La Paulina queso reggianito rallado 150 grs",
@@ -78,15 +87,6 @@
     "category": "fiambres",
     "image": "images/carrefour/la_paulina_queso_reggianito_rallado_150_grs.webp",
     "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/758433-170-170?v=638981384051630000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Queso rallado La Serenísima reggianito flow pack 175 g",
-    "price": 8700.0,
-    "market": "zenith",
-    "category": "fiambres",
-    "image": "images/carrefour/queso_rallado_la_serenisima_reggianito_flow_pack_175_g.webp",
-    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834071-170-170?v=639102209997800000&width=170&height=170&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   }
 ]

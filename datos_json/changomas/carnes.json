@@ -6,7 +6,7 @@
     "category": "carnes",
     "image": "images/changomas/bondiola_congelada_2_5_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354369-230-230?v=638836183300400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Carne Picada Swift Congelada 500g",
@@ -15,7 +15,7 @@
     "category": "carnes",
     "image": "images/changomas/carne_picada_swift_congelada_500g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/293360-230-230?v=638985564381800000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Carre De Cerdo Congelado 1 Kg",
@@ -24,7 +24,7 @@
     "category": "carnes",
     "image": "images/changomas/carre_de_cerdo_congelado_1_kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/360746-230-230?v=638926776637330000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Pechito De Cerdo Congelado 1,2kg",
@@ -33,34 +33,7 @@
     "category": "carnes",
     "image": "images/changomas/pechito_de_cerdo_congelado_1_2kg.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392152-230-230?v=639243799588100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Tapa De Asado De Novillito Envasado Al Vacío 1,2 Kg",
-    "price": 13999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/tapa_de_asado_de_novillito_envasado_al_vacio_1_2_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302323-230-230?v=638316309774830000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Asado De Tira Congelado 1,2 Kg",
-    "price": 13999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/asado_de_tira_congelado_1_2_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/259576-230-230?v=638926776426700000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
-  },
-  {
-    "name": "Asado De Tira De Novillito 1 Kg",
-    "price": 13999.0,
-    "market": "terra",
-    "category": "carnes",
-    "image": "images/changomas/asado_de_tira_de_novillito_1_kg.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/317818-230-230?v=638453577764400000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Picada Especial 800g",
@@ -69,16 +42,16 @@
     "category": "carnes",
     "image": "images/changomas/picada_especial_800g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392044-230-230?v=639237882940100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
   },
   {
-    "name": "Carne Picada Magra 800g",
-    "price": 16399.0,
+    "name": "Asado De Tira Congelado 1,2 Kg",
+    "price": 16599.0,
     "market": "terra",
     "category": "carnes",
-    "image": "images/changomas/carne_picada_magra_800g.webp",
-    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392042-230-230?v=639237882205100000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "image": "images/changomas/asado_de_tira_congelado_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/259576-230-230?v=638926776426700000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   },
   {
     "name": "Tortuguita De Novillo Envasado Al Vacío 900 G",
@@ -87,6 +60,33 @@
     "category": "carnes",
     "image": "images/changomas/tortuguita_de_novillo_envasado_al_vacio_900_g.webp",
     "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/367313-230-230?v=638985720054000000&width=230&height=230&aspect=true",
-    "scraped_at": "2026-12-31"
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Asado De Tira De Novillito 1 Kg",
+    "price": 17299.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/asado_de_tira_de_novillito_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/317818-230-230?v=638453577764400000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Paleta De Novillito Envasado Al Vacío 1.2 Kg",
+    "price": 17699.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/paleta_de_novillito_envasado_al_vacio_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/367775-230-230?v=638987316752900000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "name": "Tapa De Asado De Novillito Envasado Al Vacío 1,2 Kg",
+    "price": 18299.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/tapa_de_asado_de_novillito_envasado_al_vacio_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302323-230-230?v=638316309774830000&width=230&height=230&aspect=true",
+    "scraped_at": "2027-01-01"
   }
 ]
